@@ -21,3 +21,11 @@ https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metrico
 
 ## Tools
 - fonts.sh: fetch fonts. render.py: pin + 7-slide carousel (edit SLIDES / pin text). overlay.py: hook bar + caption PNGs. daily_clip_example.py: still-frame clip + VO + timed captions.
+
+## Scheduling window (added Dec 7, 2026; overrides the daily-run prompt)
+- Dec 8-14 are already fully scheduled (pin 10:30 AM, TikTok carousel 12:15 PM, video 5:30 PM PT on TikTok/FB Reel/YT Short).
+- `log.json` -> `scheduled_through` is the last filled date. NEVER schedule on or before it.
+- Each daily run fills only the day 7 days after today (Dec 8 run fills Dec 15), same three slots, then sets `scheduled_through` to that date.
+- Before scheduling, call Metricool getScheduledPosts for brand 8660300 on the target date and skip any slot that already has a post.
+- Back-catalog pins: the daily 10:30 AM pin slot covers it; do not add extra pins on already-filled days.
+- what-is-ai has no pack yet: give it one first.
