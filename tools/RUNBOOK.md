@@ -1,0 +1,23 @@
+# IA social pipeline runbook
+
+Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube; no Instagram yet). Timezone America/Los_Angeles.
+Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
+https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
+
+## Rules (from Goddess Rogenie)
+- Every fact comes from the IA article it promotes (src/content/articles/*.mdx in rogenie/intelligentiaantiqua-site; use keyTakeaways + sources). Never invent stats.
+- Terminology: "Super Intelligence (AI)" / "SI (AI)"; keep quotes and report titles as written.
+- Voice: ElevenLabs voice vYcEaGsdNl4URUaHv1FH (Gabriella), model eleven_multilingual_v2, generations_count 1. Download content_url (elevenlabsusercontent.com is allowlisted). Word timings come back in creative_get_flow_run_status.
+- Voiceover never reads the hook. Hook is on screen only.
+- Her photos and very short clips become ONE still frame (no loop, no zoom). Real videos play normally; mute original audio.
+- Book links (#ad #CommissionsEarned + "As an Amazon Associate I earn from qualifying purchases."):
+  Family Safety Book https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20 (default)
+  Password & Account Logbook https://www.amazon.com/dp/B0HV2WCNW9?tag=intelligentiaantiqua82-20 (password / chatbot-privacy topics)
+  TikTok: "link in bio" (bio -> https://intelligentiaantiqua.com/books/). Facebook: clickable links in text. YouTube Shorts: links not clickable, still list site.
+- Pinterest boards: "Super Intelligence (AI) Scam Safety" [scams], "Super Intelligence (AI) for Beginners" [how-to], "SI (AI) Explained" [explained].
+- Flags: TikTok isAigc true on AI-voiced video, commercialContentOwnBrand true; YouTube type short, madeForKids false, isAiGeneratedContent true.
+- Drive: daily drop folder 1qhvv6VabC0B1N49j7LA82rg7pp9dIXmT; move processed files to Done 1E49E9GFoj4A3PX-vo-N9mYyhOSxYPWxZ. Never share or delete anything in Drive.
+- Scripts sheet: 1Vwrg4G8fuLeYfIBxQ-Na8pg9pPhaoqkY8nZF9r9AKB4 tab Scripts (B hook, C tag, D script, E ending line, F article, J book link). Voice her script exactly as edited.
+
+## Tools
+- fonts.sh: fetch fonts. render.py: pin + 7-slide carousel (edit SLIDES / pin text). overlay.py: hook bar + caption PNGs. daily_clip_example.py: still-frame clip + VO + timed captions.
