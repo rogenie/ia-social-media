@@ -7,7 +7,8 @@
         "what-not-to-tell-ai-chatbots": "2026-12-11",
         "why-ai-makes-things-up": "2026-12-12",
         "ai-holiday-shopping-scams": "2026-12-13",
-        "what-alignment-means": "2026-12-14"
+        "what-alignment-means": "2026-12-14",
+        "what-is-ai": "2026-12-15"
     },
     "video": {
         "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
@@ -17,8 +18,18 @@
         "what-not-to-tell-ai-chatbots": "2026-12-11",
         "why-ai-makes-things-up": "2026-12-12",
         "ai-holiday-shopping-scams": "2026-12-13",
-        "what-alignment-means": "2026-12-14"
+        "what-alignment-means": "2026-12-14",
+        "what-is-ai": "2026-12-15"
     },
-    "scheduled_through": "2026-12-14",
-    "note": "Dec 8-14 pre-scheduled on Dec 7 (pin 10:30, TikTok carousel 12:15, video 5:30 PM PT daily). Daily run tops up from Dec 15; what-is-ai has no pack yet."
+    "scheduled_through": "2026-12-15",
+    "note": "Dec 8-15 scheduled (pin 10:30, TikTok carousel 12:15, video 5:30 PM PT). Next: will-ai-take-my-job (pending_packs). extra_pins are unscheduled back-catalog pins (texts in tools/data_2026_12_08.py) for pin slots on days with no new pack.",
+    "pending_packs": {
+        "will-ai-take-my-job": "rendered 2026-12-08 (pin.png + slide1-7, captions in tools/data_2026_12_08.py); schedule its pin, carousel and video on the next open day"
+    },
+    "extra_pins": [
+        "2026-12/what-is-ai/pin2.png",
+        "2026-12/what-is-ai/pin3.png",
+        "2026-12/will-ai-take-my-job/pin2.png",
+        "2026-12/will-ai-take-my-job/pin3.png"
+    ]
 }

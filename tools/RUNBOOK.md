@@ -29,3 +29,5 @@ https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metrico
 - Before scheduling, call Metricool getScheduledPosts for brand 8660300 on the target date and skip any slot that already has a post.
 - Back-catalog pins: the daily 10:30 AM pin slot covers it; do not add extra pins on already-filled days.
 - what-is-ai has no pack yet: give it one first.
+- `pending_packs` in log.json: packs already rendered but not yet scheduled. Schedule these first (pin, carousel and video for that slug) before making new ones.
+- `extra_pins`: the 2nd/3rd pins for each new article. Use them for the 10:30 AM pin slot on days with no new pack, then remove them from the list. Captions/titles live in tools/data_*.py.
