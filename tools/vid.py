@@ -20,7 +20,7 @@ for p in PACKS:
     args=[];flt=""
     for i in range(7):
         d=T[i+1]-T[i]+X; fr=int(d*30)+2
-        args+=["-i",f"{od}/slide{i+1}.png"]
+        args+=["-i",f"{od}/slide{i+1}.jpg"]
         flt+=f"[{i}:v]scale=1188:2112,zoompan=z='min(zoom+0.0004,1.07)':d={fr}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,format=yuv420p,setpts=PTS-STARTPTS[v{i}];"
     prev="v0"
     for i in range(1,7):

@@ -22,6 +22,6 @@ def pin2(p,out):
 for p in PACKS:
     od=f"/home/user/ia-social-media/2026-12/{p['slug']}"; os.makedirs(od,exist_ok=True)
     R.SLIDES=p["slides"]
-    for i in range(7): R.slide(i,f"{od}/slide{i+1}.png")
+    for i in range(7): R.slide(i,f"{od}/slide{i+1}.jpg")
     pin2(p,f"{od}/pin.png")
 print("ok")
