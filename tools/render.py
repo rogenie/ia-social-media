@@ -77,8 +77,10 @@ def slide(i,out,W=1080,H=1920):
             y=block(d,para,font("CormorantGaramond.ttf",48 if small else 66,500),100,y,880,(170,150,120) if small else LGOLD,1.2)+20
     d.text((W-200,H-330),f"{i+1}/{len(SLIDES)}",font=font("Cinzel.ttf",40,600),fill=(120,100,75))
     footer(im,d,W,H)
-    im.save(out)
+    # TikTok (via Metricool) rejects PNG: carousel slides must be JPEG.
+    out=out[:-4]+".jpg" if out.lower().endswith(".png") else out
+    im.convert("RGB").save(out,"JPEG",quality=92,optimize=True)
 
 if __name__=="__main__":
     pin("pin.png")
-    for i in range(len(SLIDES)): slide(i,f"slide{i+1}.png")
+    for i in range(len(SLIDES)): slide(i,f"slide{i+1}.jpg")

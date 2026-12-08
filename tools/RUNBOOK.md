@@ -19,6 +19,11 @@ https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metrico
 - Drive: daily drop folder 1qhvv6VabC0B1N49j7LA82rg7pp9dIXmT; move processed files to Done 1E49E9GFoj4A3PX-vo-N9mYyhOSxYPWxZ. Never share or delete anything in Drive.
 - Scripts sheet: 1Vwrg4G8fuLeYfIBxQ-Na8pg9pPhaoqkY8nZF9r9AKB4 tab Scripts (B hook, C tag, D script, E ending line, F article, J book link). Voice her script exactly as edited.
 
+## Image formats (Dec 8, 2026)
+- TikTok carousel slides MUST be JPEG (slide1.jpg ... slide7.jpg). Metricool/TikTok rejects image/png ("use image/jpeg, image/jpg or image/webp"). render.slide() now writes .jpg.
+- Pinterest pins may stay PNG. Video covers: jpg/png only.
+- Before scheduling any TikTok post, check every media URL ends in .jpg/.jpeg/.webp or .mp4.
+
 ## Tools
 - fonts.sh: fetch fonts. render.py: pin + 7-slide carousel (edit SLIDES / pin text). overlay.py: hook bar + caption PNGs. daily_clip_example.py: still-frame clip + VO + timed captions.
 
