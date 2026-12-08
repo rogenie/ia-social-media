@@ -36,3 +36,8 @@ https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metrico
 - what-is-ai has no pack yet: give it one first.
 - `pending_packs` in log.json: packs already rendered but not yet scheduled. Schedule these first (pin, carousel and video for that slug) before making new ones.
 - `extra_pins`: the 2nd/3rd pins for each new article. Use them for the 10:30 AM pin slot on days with no new pack, then remove them from the list. Captions/titles live in tools/data_*.py.
+
+## Queued articles (added Dec 8, 2026)
+- The site now merges guides ahead of time. A guide with a future `publishDate` is in src/content/articles but NOT live until that date (Pacific); its URL 404s before then.
+- You may render a pack for a queued guide early, but only schedule posts that link to it on or after its `publishDate`. Never schedule a post for a date before the guide's `publishDate`.
+- Queue as of Dec 8: ai-toys-for-kids (Dec 9), what-is-an-ai-agent (Dec 11), when-will-agi-arrive (Dec 14). New guides keep arriving Mon/Wed/Fri; check publishDate every run.
