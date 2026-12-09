@@ -99,5 +99,5 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   Hook (from Dec 8, Day 3 on): she may give the on-screen hook herself, e.g. "Day N exploiting AI so I can stay lazy" - use her words as given; keep building on it (Day N+1).
   Tips that involve AI buying for you: add the NY AG safety step (limit access, spending limits, approve before it pays) and never suggest pasting a card into a chat.
   Drive (her standing ask): save EVERY raw clip and edited cut to IA Daily Video Drop > Lazy Girl AI Tips > Raw (1bmVm3qPnPop-QGuthAv9_fbJkO0oVAKe) and Edited (1K8zT-PP2JC0Km_Y_1zQdf7WyHwtH-kl1). Never compress her raw; if one is too big to upload (~17 MB connector limit), tell her which.
-  TikTok: schedule with autoPublish false (notify mode) so she adds a trending sound in the app; isAigc false (no AI voice).
+  TikTok: autoPublish TRUE, no added sound, her own voice only (she chose this Dec 8; no phone ping). isAigc false (no AI voice). title is required.
 - Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
