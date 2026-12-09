@@ -1,6 +1,6 @@
 # IA social pipeline runbook
 
-Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube; no Instagram yet). Timezone America/Los_Angeles.
+Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube, instagram @intelligentiaantiqua connected Dec 8). Timezone America/Los_Angeles.
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
 
@@ -100,5 +100,6 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   Hook (from Dec 8, Day 3 on): she may give the on-screen hook herself, e.g. "Day N exploiting AI so I can stay lazy" - use her words as given; keep building on it (Day N+1).
   Tips that involve AI buying for you: add the NY AG safety step (limit access, spending limits, approve before it pays) and never suggest pasting a card into a chat.
   Drive (her standing ask): save EVERY raw clip and edited cut to IA Daily Video Drop > Lazy Girl AI Tips > Raw (1bmVm3qPnPop-QGuthAv9_fbJkO0oVAKe) and Edited (1K8zT-PP2JC0Km_Y_1zQdf7WyHwtH-kl1). Never compress her raw; if one is too big to upload (~17 MB connector limit), tell her which.
+  Instagram: also post each Lazy Girl video as an IG REEL (instagramData type REEL, showReelOnFeed true, autoPublish true, same text), same time as TikTok. Her own reels do well on IG.
   TikTok: autoPublish TRUE, no added sound, her own voice only (she chose this Dec 8; no phone ping). isAigc false (no AI voice). title is required.
 - Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
