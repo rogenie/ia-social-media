@@ -88,3 +88,8 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Caption = the TikTok caption (ends "link in bio") + hashtags.
 - Audio: Metricool's API only adds IG audio to Reels (audioConfiguration), not carousels. IG carousels go out silent unless she adds music in the IG app.
 - Pins and paused videos are unchanged. Don't touch other threads' videos (e.g. Lazy Girl).
+
+## Posting times (added Dec 9, 2026; her words: "Schedule it on the best times according to platform best for potential vitality")
+- Before scheduling, call Metricool getBestTimeToPostByNetwork (brand 8660300, America/Los_Angeles) for tiktok and instagram for the target day, and post carousels at that day's top hour. As of Dec 9 the data peaks at 10:00 AM PT every day on both (TikTok's next best: 6 PM and 12 PM).
+- Pinterest has no Metricool best-time data; pins stay 10:30 AM PT (inside Sprout Social's 10 AM-1 PM Pinterest window).
+- Videos (other threads, e.g. Lazy Girl / kit videos) use other slots such as 5:30-6 PM; never put two posts on the same network in the same hour.
