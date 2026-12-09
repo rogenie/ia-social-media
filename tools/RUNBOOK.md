@@ -91,4 +91,4 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   Edit: HER OWN VOICE, no AI voiceover. Hook "lazy SI (AI) tips from my bed 🛌" + "pt. N" for the first 3 s, captions of her words in the lower third, then a 1.5 s hold with "anyway. goodnight." over the pillow (not her face). See tools/lazy_girl_clip.py.
   Caption: the tip in one line + "Receipts: <official help page>" + "Comment the app you want a lazy SI (AI) tip for 🛌" + hashtags. Check the tip against the company's help page the day it posts.
   TikTok: schedule with autoPublish false (notify mode) so she adds a trending sound in the app; isAigc false (no AI voice).
-- Nov/Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
+- Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
