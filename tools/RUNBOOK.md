@@ -88,7 +88,7 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   `curl -sL -o clip.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
   (The Drive connector refuses files over 10 MB; chat uploads also hit a size limit.)
 - Series "Lazy Girl AI Tips": she films ~8 s in bed, SAME position every time, saying one tip. We write a ridiculous, relatable on-screen hook for each one.
-  Edit: HER OWN VOICE, no AI voiceover. Hook "lazy SI (AI) tips from my bed 🛌" + "pt. N" for the first 3 s, captions of her words in the lower third, then a 1.5 s hold with "anyway. goodnight." over the pillow (not her face). See tools/lazy_girl_clip.py.
+  Edit: HER OWN VOICE, no AI voiceover. LAYOUT v2 (her feedback Dec 8): narrow hook box (x 150-930, clear of TikTok side UI) for the FULL first 3 s; spoken captions sit DIRECTLY UNDER the hook box, same narrow width, for the whole video; end with a 1.5 s hold "anyway. goodnight." in the same spot. Renderer: tools/lazy_girl.py <cfg.json> (examples: tools/lazy_girl_cfg_dayN.json). Hook from Day 3 on: "Day N exploiting AI so I can stay lazy 🛌" unless she gives one.
   Caption: the tip in one line + "Receipts: <official help page>" + "Comment the app you want a lazy SI (AI) tip for 🛌" + hashtags. Check the tip against the company's help page the day it posts.
   CAPTION TEMPLATE (she called pt. 1 "perfect", Dec 8) - copy this shape every time:
     too broke to DoorDash, rich in leftovers 🛌 snap your fridge, upload it to ChatGPT, and ask for dinner using only what's in there. it can misread stuff, so sniff-test before you cook 😭
