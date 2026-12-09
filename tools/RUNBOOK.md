@@ -81,3 +81,10 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Slides 2-4: a few plain words each, Gen Z tone ("the tea", "plot twist"), source in the small line under any fact.
 - Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
 - Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
+
+## Instagram (connected Dec 9, 2026; Metricool brand 8660300 instagram "intelligentiaantiqua")
+- Every TikTok carousel also goes to Instagram as a carousel POST, same day 12:15 PM PT, as a separate Metricool post (provider instagram, instagramData type POST).
+- IG slides are 4:5 (1080x1350): `python3 tools/punch.py --ig <slug>` writes 2026-12/<slug>/ig/slide1-5.jpg. Never send the 9:16 TikTok slides to IG.
+- Caption = the TikTok caption (ends "link in bio") + hashtags.
+- Audio: Metricool's API only adds IG audio to Reels (audioConfiguration), not carousels. IG carousels go out silent unless she adds music in the IG app.
+- Pins and paused videos are unchanged. Don't touch other threads' videos (e.g. Lazy Girl).
