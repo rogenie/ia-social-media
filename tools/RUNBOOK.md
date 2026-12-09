@@ -16,9 +16,9 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 
 ## Safety Kit promo video (Dec 9, 2026, her OK)
 Her mix: about 10% of videos are automated Safety Kit promos; the rest are her own raw clips with viral audio.
-- Slot: every SUNDAY 5:30 PM PT. TikTok only for now (Metricool can add music only on TikTok). Add an Instagram Reel with audioConfiguration once Instagram is in the IA brand. FB Reel / YT Short only once a licensed music track is baked in (none yet).
+- Slot: every SUNDAY 5:30 PM PT. TikTok only for now. Add an Instagram Reel with audioConfiguration once Instagram is in the IA brand. FB Reel / YT Short only once a licensed music track is baked in (none yet).
 - Media: https://raw.githubusercontent.com/rogenie/ia-social-media/main/2026-12/kit-promo/kit-promo-1.mp4 (silent file, no voiceover). Rotate if more kit-promo-N.mp4 files exist.
-- tiktokData: autoAddMusic true (she wants audio on every video), commercialContentOwnBrand true, isAigc false, title "Your family needs a code word".
+- She wants audio on every video, but Metricool refuses autoAddMusic on TikTok VIDEOS (images/carousels only). So schedule with autoPublish FALSE: Metricool sends her phone a notification and she adds a trending sound in TikTok. tiktokData: commercialContentOwnBrand true, isAigc false, title "Your family needs a code word". First one scheduled Dec 13.
 - Caption must OPEN with "#ad Intelligentia Antiqua makes this product." Never claim the kit prevents or stops scams. No price on slides or caption; point to "link in bio" (bio -> site, Safety Kit is in the header).
 - Renderer: tools/kit_promo_render.js (Playwright; text inside the TikTok safe zone).
 
