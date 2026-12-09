@@ -30,6 +30,7 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 
 ## Image formats (Dec 8, 2026)
 - TikTok carousel slides MUST be JPEG (slide1.jpg ... slide7.jpg). Metricool/TikTok rejects image/png ("use image/jpeg, image/jpg or image/webp"). render.slide() now writes .jpg.
+- TikTok SAFE ZONE (Dec 9): on phones TikTok crops photo slides to about y 225-1695 of 1080x1920 and covers the top ~110 px of that (search bar), the right ~140 px (icons) and the bottom (dots + caption). All slide text/logo/page number stays inside x 96-900, y 400-1530 (render.SAFE). No edge border on carousel slides. render.slide() auto-shrinks text to fit; check a contact sheet before scheduling.
 - Pinterest pins may stay PNG. Video covers: jpg/png only.
 - Before scheduling any TikTok post, check every media URL ends in .jpg/.jpeg/.webp or .mp4.
 
