@@ -1,0 +1,62 @@
+# Short-form carousels (her rule Dec 9, 2026): 3-second attention span, layman's
+# terms, Gen Z, a few words per slide, 5 slides, extremely controversial hook
+# (a question or a true claim, never a false fact), sourced answer after.
+# Slide = (kicker, headline, small source line or None). Last slide: no price,
+# just "link in bio" to the guide and the book.
+FSB="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+LOG="https://www.amazon.com/dp/B0HV2WCNW9?tag=intelligentiaantiqua82-20"
+END=("SAVE THIS","Full guide + our book: link in bio.",None)
+SERIES="REAL, ARTIFICIAL OR ANCIENT?"
+CAR={
+"ancient-or-ai-noahs-ark":[
+ (SERIES,"They found Noah’s Ark??",None),
+ ("THE TEA","Nope. AI made it.","Fact-checkers rated it false. Source: What the Fact, Oct 13, 2026"),
+ ("BUT","40M+ views anyway.","Reported by Al Jazeera, via What the Fact"),
+ ("HOW TO TELL","No museum. No dig team. Too perfect.",None),
+ END],
+"ancient-or-ai-pyramid-city":[
+ (SERIES,"A secret city under the pyramids??",None),
+ ("THE TEA","The radar can’t see that deep.","Experts: about 2 meters, not 2 km. Source: National Geographic"),
+ ("ALSO","Not peer-reviewed.","Source: National Geographic"),
+ ("PLOT TWIST","Their last pyramid paper? Retracted.","Aug 2026. Source: Retraction Watch"),
+ END],
+"ancient-or-ai-vending-machine":[
+ (SERIES,"Ancient Greeks had vending machines??",None),
+ ("THE TEA","Yep. Coin in, holy water out.","Hero of Alexandria, ~1st century CE. Source: HistoryofInformation.com"),
+ ("HOW","The coin WAS the button.","It tipped a lever that opened a valve."),
+ ("SO","Smart machines? An ancient dream.",None),
+ END],
+"what-not-to-tell-ai-chatbots":[
+ ("SI (AI) PRIVACY","Your chatbot is NOT your bestie.",None),
+ ("NEVER PASTE","SSN. Passwords. PINs. Card numbers. Health info.","Source: NY Department of State, Nov 9, 2026"),
+ ("ALSO","A pic of your ID is still your ID.",None),
+ ("THE RULE","Wouldn’t post it? Don’t paste it.",None),
+ END],
+"ai-holiday-shopping-scams":[
+ ("SI (AI) SCAMS","That cute holiday shop? Might be fake.",None),
+ ("THE TEA","Scammers can build one in minutes.","Fake photos, fake reviews. Source: Microsoft Cyber Signals"),
+ ("DO THIS","Type the store’s address yourself.",None),
+ ("AND","Pay with a credit card.",None),
+ END],
+"what-is-ai":[
+ ("SI (AI) EXPLAINED","Is AI actually smart?",None),
+ ("THE TEA","It predicts the next likely word.",None),
+ ("SO","Confident is not correct.","NIST calls it confabulation. Source: NIST AI 600-1"),
+ ("THE MOVE","Treat every answer like a draft.",None),
+ END],
+"will-ai-take-my-job":[
+ ("SI (AI) AND YOUR JOB","Is AI coming for your job?",None),
+ ("THE TEA","Most jobs? Not yet.","Source: International AI Safety Report 2026"),
+ ("BUT","22–25s in AI-exposed jobs: down 19%.","Vs trend. A pattern, not proof of cause. Source: Stanford Digital Economy Lab"),
+ ("THE MOVE","Use it on your real work. Never pay to get hired.",None),
+ END],
+}
+CAP={
+"ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
+"ancient-or-ai-pyramid-city":"A secret city under the pyramids?? 🏜️ Experts say the radar sees about 2 meters, not 2 km, and it wasn’t peer-reviewed (National Geographic). Their last pyramid paper got retracted (Retraction Watch). Receipts or it didn’t happen 👇",
+"ancient-or-ai-vending-machine":"Ancient Greeks had vending machines?? 🏛️ Yep. Hero of Alexandria described a coin-operated holy water machine around the 1st century CE (HistoryofInformation.com). Real, artificial or ancient? Guess the next one 👇",
+"what-not-to-tell-ai-chatbots":"Your chatbot is not your bestie 💀 New York says never share your SSN, passwords, PINs, card numbers or health info with one. Wouldn’t post it? Don’t paste it. Full guide + our password logbook: link in bio.",
+"ai-holiday-shopping-scams":"That cute holiday shop might be fake 🎁 Microsoft says scammers can build one in minutes. Type the address yourself and pay with a credit card. Full guide + our family safety book: link in bio.",
+"what-is-ai":"Is AI actually smart? 🤔 It predicts the next likely word, and NIST calls a confident wrong answer confabulation. Treat every answer like a draft. Full guide: link in bio.",
+"will-ai-take-my-job":"Is AI coming for your job? 👀 For most jobs, not yet (International AI Safety Report 2026). First jobs for 22–25s in AI-exposed roles are down about 19% vs trend (Stanford). Never pay to get hired. Full guide: link in bio.",
+}

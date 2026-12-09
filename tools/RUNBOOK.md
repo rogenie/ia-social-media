@@ -60,3 +60,10 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 - Framing: claim vs evidence. Never say aliens or a "lost race" built anything; credit the real builders. Never call a named person a fraud or liar; quote experts. Don't repost fake clips; describe them. Label any AI imagery; prefer text-only slides.
 - Each series post links to a live IA guide (deepfake/fake-content -> ai-scams-voice-clones-and-deepfakes; claim-checking -> why-ai-makes-things-up; real ancient tech/myths -> what-is-ai or what-alignment-means). Once the site guide "Ancient or AI? How to spot fake history videos" is live, link that for fake-content posts.
 - Next topic ideas (all in the research doc): Talos the bronze robot, Pandora "a kind of AI agent" (Adrienne Mayor), Antikythera mechanism + the "jammed like a printer" preprint with its caveats, AI reading the Herculaneum scroll PHerc. 1667, Gunung Padang retraction, Göbekli Tepe (real, ~12,000 years old; lost-civilization claims lack evidence).
+
+## Short carousels (added Dec 9, 2026; her words: "the more layman's terms in there, genz vibe quick and clear the better. People's attention span is literally 3 seconds", "Hook needs to be extremely controversial", "Remove pricing on last slide. Just link to buy it.")
+- EVERY TikTok carousel (series and article) is 5 slides, rendered with `python3 tools/punch.py <slug>` from tools/data_punch.py into 2026-12/<slug>/short/slide1-5.jpg. The older 7-slide sets are retired.
+- Slide 1: an extremely provocative hook, as a question or a true claim ("They found Noah's Ark??", "Your chatbot is NOT your bestie."). Never state something false as fact.
+- Slides 2-4: a few plain words each, Gen Z tone ("the tea", "plot twist"), source in the small line under any fact.
+- Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
+- Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
