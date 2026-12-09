@@ -93,3 +93,8 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Before scheduling, call Metricool getBestTimeToPostByNetwork (brand 8660300, America/Los_Angeles) for tiktok and instagram for the target day, and post carousels at that day's top hour. As of Dec 9 the data peaks at 10:00 AM PT every day on both (TikTok's next best: 6 PM and 12 PM).
 - Pinterest has no Metricool best-time data; pins stay 10:30 AM PT (inside Sprout Social's 10 AM-1 PM Pinterest window).
 - Videos (other threads, e.g. Lazy Girl / kit videos) use other slots such as 5:30-6 PM; never put two posts on the same network in the same hour.
+
+## Affiliate link on every post (added Dec 9, 2026; her words: "Make sure every post have affiliate link/s")
+- Carousels (TikTok + IG): caption = data_punch.caption(slug, tags) -> "📚 <book> on Amazon + the full guide: link in bio. #ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases." Book map in data_punch.BOOK (password/chatbot-privacy -> Logbook, else Family Safety Book).
+- Pins: pinLink = the Amazon book link with ?tag=intelligentiaantiqua82-20 (never just the article), text ends "Link: <book> on Amazon." + the disclosure.
+- Videos are owned by the other thread but follow the same rule.

@@ -60,3 +60,13 @@ CAP={
 "what-is-ai":"Is AI actually smart? 🤔 It predicts the next likely word, and NIST calls a confident wrong answer confabulation. Treat every answer like a draft. Full guide: link in bio.",
 "will-ai-take-my-job":"Is AI coming for your job? 👀 For most jobs, not yet (International AI Safety Report 2026). First jobs for 22–25s in AI-exposed roles are down about 19% vs trend (Stanford). Never pay to get hired. Full guide: link in bio.",
 }
+
+# Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
+# Every caption ends with the book line + disclosure; pins link straight to the book.
+BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG)}
+def book(slug): return BOOK.get(slug,("Our Family Safety Book",FSB))
+DISCLOSE="#ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases."
+def caption(slug,tags):
+    name,_=book(slug)
+    base=CAP[slug].replace(" Full guide + our password logbook: link in bio.","").replace(" Full guide + our family safety book: link in bio.","").replace(" Full guide: link in bio.","")
+    return f"{base} 📚 {name} on Amazon + the full guide: link in bio. {DISCLOSE} {tags}"
