@@ -81,3 +81,14 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Slides 2-4: a few plain words each, Gen Z tone ("the tea", "plot twist"), source in the small line under any fact.
 - Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
 - Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
+
+## Filmed drops: "Raw" tab + Lazy Girl AI Tips (added Dec 8, 2026)
+- Scripts sheet has a "Raw" tab (Date, Hook = Drive file name, Script = her instruction, not a finished script).
+- Download drops of any size: the Drop folder is shared Anyone-with-link (she set it), and drive.usercontent.google.com is allowlisted:
+  `curl -sL -o clip.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
+  (The Drive connector refuses files over 10 MB; chat uploads also hit a size limit.)
+- Series "Lazy Girl AI Tips": she films ~8 s in bed, SAME position every time, saying one tip. We write a ridiculous, relatable on-screen hook for each one.
+  Edit: HER OWN VOICE, no AI voiceover. Hook "lazy SI (AI) tips from my bed 🛌" + "pt. N" for the first 3 s, captions of her words in the lower third, then a 1.5 s hold with "anyway. goodnight." over the pillow (not her face). See tools/lazy_girl_clip.py.
+  Caption: the tip in one line + "Receipts: <official help page>" + "Comment the app you want a lazy SI (AI) tip for 🛌" + hashtags. Check the tip against the company's help page the day it posts.
+  TikTok: schedule with autoPublish false (notify mode) so she adds a trending sound in the app; isAigc false (no AI voice).
+- Nov/Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
