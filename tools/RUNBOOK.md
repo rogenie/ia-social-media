@@ -1,6 +1,6 @@
 # IA social pipeline runbook
 
-Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube; no Instagram yet). Timezone America/Los_Angeles.
+Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube, instagram @intelligentiaantiqua connected Dec 8). Timezone America/Los_Angeles.
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
 
@@ -81,3 +81,30 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Slides 2-4: a few plain words each, Gen Z tone ("the tea", "plot twist"), source in the small line under any fact.
 - Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
 - Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
+
+## Filmed drops: "Raw" tab + Lazy Girl AI Tips (added Dec 8, 2026)
+- Scripts sheet has a "Raw" tab (Date, Hook = Drive file name, Script = her instruction, not a finished script).
+- Download drops of any size: the Drop folder is shared Anyone-with-link (she set it), and drive.usercontent.google.com is allowlisted:
+  `curl -sL -o clip.mp4 "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t"`
+  (The Drive connector refuses files over 10 MB; chat uploads also hit a size limit.)
+- Series "Lazy Girl AI Tips": she films ~8 s in bed, SAME position every time, saying one tip. We write a ridiculous, relatable on-screen hook for each one.
+  Edit: HER OWN VOICE, no AI voiceover. LAYOUT v2 (her feedback Dec 8): narrow hook box (x 150-930, clear of TikTok side UI) for the FULL first 3 s; spoken captions sit DIRECTLY UNDER the hook box, same narrow width, for the whole video; end with a 1.5 s hold "anyway. goodnight." in the same spot. Renderer: tools/lazy_girl.py <cfg.json> (examples: tools/lazy_girl_cfg_dayN.json). Hook from Day 3 on: "Day N exploiting AI so I can stay lazy 🛌" unless she gives one.
+  Caption: the tip in one line + "Receipts: <official help page>" + "Comment the app you want a lazy SI (AI) tip for 🛌" + hashtags. Check the tip against the company's help page the day it posts.
+  DESCRIPTION FIRST LINE (her ask Dec 8): "Day N of exploiting AI so I can stay lazy 🛌"; TikTok title the same without emoji.
+  CAPTION TEMPLATE (she called pt. 1 "perfect", Dec 8) - copy this shape every time:
+    too broke to DoorDash, rich in leftovers 🛌 snap your fridge, upload it to ChatGPT, and ask for dinner using only what's in there. it can misread stuff, so sniff-test before you cook 😭
+    Receipts: OpenAI says image uploads work on Free and paid ChatGPT plans, and it can get descriptions wrong: help.openai.com/en/articles/8400551
+    Comment the app you want a lazy SI (AI) tip for 🛌
+    #lazygirl #AItips #SuperIntelligence #ChatGPT #dinnerideas #lifehacks #techtok
+  CAPTIONS FROM TRANSCRIPT (she approved Dec 8): transcribe her clip with ElevenLabs creative_transcribe_audio (eleven_scribe_v1, one run). Lean: concat several clips' audio (ffmpeg, 1.5 s gaps) into one mp3, push it to this repo, creative_attach_reference_file with the raw URL, transcribe once, split words by offset. Use her exact words for on-screen captions and word timings; the post description must match exactly what she says in that clip.
+  Hook (from Dec 8, Day 3 on): she may give the on-screen hook herself, e.g. "Day N exploiting AI so I can stay lazy" - use her words as given; keep building on it (Day N+1).
+  Tips that involve AI buying for you: add the NY AG safety step (limit access, spending limits, approve before it pays) and never suggest pasting a card into a chat.
+  Drive (her standing ask): save EVERY raw clip and edited cut to IA Daily Video Drop > Lazy Girl AI Tips > Raw (1bmVm3qPnPop-QGuthAv9_fbJkO0oVAKe) and Edited (1K8zT-PP2JC0Km_Y_1zQdf7WyHwtH-kl1). Never compress her raw; if one is too big to upload (~17 MB connector limit), tell her which.
+  Instagram: also post each Lazy Girl video as an IG REEL (instagramData type REEL, showReelOnFeed true, autoPublish true, same text), same time as TikTok. Her own reels do well on IG.
+  PLATFORMS + TIMES (her ask Dec 9): every Lazy Girl video goes to TikTok, IG Reel, Facebook Reel AND YouTube Short, autoPublish true, one per day. Time = each network's top hour from getBestTimeToPostByNetwork for that day (Dec 10-13 data: TikTok/IG/FB top 10 AM PT, YouTube 4 PM PT). Never stack two posts on the same network at the same time: carousels own 10 AM on TikTok/IG, so Lazy Girl TikTok+IG+FB go at the 2nd-best hour, 6:00 PM PT; YouTube Short 4:00 PM PT. Group networks sharing a time into one post. YouTube: youtubeData type short, title "Day N of exploiting AI so I can stay lazy 🛌 #shorts", category HOWTO_STYLE, madeForKids false. Facebook: facebookData type REEL, title "Day N of exploiting AI so I can stay lazy".
+  AFFILIATE LINK ON EVERY POST (her ask Dec 9: "Make sure every post have affiliate link/s"): before the "Comment the app..." line add
+    📚 <book pitch tied to the tip> (link in bio): https://www.amazon.com/dp/<ASIN>?tag=intelligentiaantiqua82-20
+    #ad · As an Amazon Associate I earn from qualifying purchases.
+  Book map: passwords/logins/chatbot privacy/work data -> Password & Account Logbook B0HV2WCNW9; everything else -> Family Safety Book B0HV39LHVL. Full URL stays in the text (clickable on FB; TikTok/IG/Shorts readers use "link in bio" -> intelligentiaantiqua.com/books/). If the tip names a product with a real Amazon listing, add that tagged link too (verify the ASIN; apps/services like Claude, Grok, Keepa have none). Never claim the book prevents scams.
+  TikTok: autoPublish TRUE, no added sound, her own voice only (she chose this Dec 8; no phone ping). isAigc false (no AI voice). title is required.
+- Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
