@@ -98,5 +98,6 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   CAPTIONS FROM TRANSCRIPT (she approved Dec 8): transcribe her clip with ElevenLabs creative_transcribe_audio (eleven_scribe_v1, one run). Lean: concat several clips' audio (ffmpeg, 1.5 s gaps) into one mp3, push it to this repo, creative_attach_reference_file with the raw URL, transcribe once, split words by offset. Use her exact words for on-screen captions and word timings; the post description must match exactly what she says in that clip.
   Hook (from Dec 8, Day 3 on): she may give the on-screen hook herself, e.g. "Day N exploiting AI so I can stay lazy" - use her words as given; keep building on it (Day N+1).
   Tips that involve AI buying for you: add the NY AG safety step (limit access, spending limits, approve before it pays) and never suggest pasting a card into a chat.
+  Drive (her standing ask): save EVERY raw clip and edited cut to IA Daily Video Drop > Lazy Girl AI Tips > Raw (1bmVm3qPnPop-QGuthAv9_fbJkO0oVAKe) and Edited (1K8zT-PP2JC0Km_Y_1zQdf7WyHwtH-kl1). Never compress her raw; if one is too big to upload (~17 MB connector limit), tell her which.
   TikTok: schedule with autoPublish false (notify mode) so she adds a trending sound in the app; isAigc false (no AI voice).
 - Dec 8 "favorite ways to use SI" clip: she rejected all cuts. Do not schedule it.
