@@ -22,7 +22,7 @@
         "what-is-ai": "2026-12-15"
     },
     "scheduled_through": "2026-12-15",
-    "note": "Dec 8-15 scheduled (pin 10:30, TikTok carousel 12:15, video 5:30 PM PT). Next: will-ai-take-my-job (pending_packs). extra_pins are unscheduled back-catalog pins (texts in tools/data_2026_12_08.py) for pin slots on days with no new pack.",
+    "note": "Dec 9: 50/50 mix live. Dec 10-15 carousels are 5-slide short/ versions (series on 10/12/14, articles 11/13/15); series pins on 11/13/15. Displaced carousels (how-to-use-an-ai-assistant, why-ai-makes-things-up, what-alignment-means) can be reused later as short/ versions. Videos paused. Next: will-ai-take-my-job (short/ rendered).",
     "pending_packs": {
         "will-ai-take-my-job": "rendered 2026-12-08 (pin.png + slide1-7, captions in tools/data_2026_12_08.py); schedule its pin, carousel and video on the next open day"
     },
@@ -32,9 +32,10 @@
         "2026-12/will-ai-take-my-job/pin2.png",
         "2026-12/will-ai-take-my-job/pin3.png"
     ],
-    "ancient_pending": {
-        "ancient-or-ai-noahs-ark": "rendered Dec 9 (short/ 5-slide); approved",
-        "ancient-or-ai-pyramid-city": "rendered Dec 9 (short/ 5-slide); approved",
-        "ancient-or-ai-vending-machine": "rendered Dec 9 (short/ 5-slide); approved"
-    }
+    "ancient": {
+        "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
+        "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
+        "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15"
+    },
+    "instagram": "IG carousels (4:5, ig/ folder): Noah's Ark posted Dec 8 ~10:10 PM PT on her ask; Dec 11-15 at 12:15 PM PT mirror the TikTok carousels."
 }
