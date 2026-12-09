@@ -4,6 +4,15 @@ Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube; no Instag
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
 
+## VIDEO PAUSE (Dec 8, 2026, overrides everything below and the run prompts)
+Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She finds the AI voiceover unnatural.
+- Make NO auto videos, NO voiceover clips, NO ElevenLabs audio. Schedule NO video posts (TikTok, FB Reel, YT Short). Leave the 5:30 PM slot empty.
+- Pins (10:30 AM) and TikTok carousels (12:15 PM) continue as normal.
+- The Dec 9-15 voiced videos were turned into Metricool drafts (not deleted). Do not reschedule them.
+- The "IA daily clip run" is switched off. If a run still fires, do nothing with her Drive clips and end with "Videos paused."
+- Do not schedule the rejected "favorite ways to use SI" clip.
+- Lifted only when project memory (social-pipeline.md) or this file says so.
+
 ## Rules (from Goddess Rogenie)
 - Every fact comes from the IA article it promotes (src/content/articles/*.mdx in rogenie/intelligentiaantiqua-site; use keyTakeaways + sources). Never invent stats.
 - Terminology: "Super Intelligence (AI)" / "SI (AI)"; keep quotes and report titles as written.
