@@ -12,6 +12,20 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 - The "IA daily clip run" is switched off. If a run still fires, do nothing with her Drive clips and end with "Videos paused."
 - Do not schedule the rejected "favorite ways to use SI" clip.
 - Lifted only when project memory (social-pipeline.md) or this file says so.
+- ONE exception: the weekly Safety Kit promo video below.
+
+## Safety Kit promo video (Dec 9, 2026, her OK)
+Her mix: about 10% of videos are automated Safety Kit promos; the rest are her own raw clips with viral audio.
+- Slot: every SUNDAY 5:30 PM PT. TikTok only for now (Metricool can add music only on TikTok). Add an Instagram Reel with audioConfiguration once Instagram is in the IA brand. FB Reel / YT Short only once a licensed music track is baked in (none yet).
+- Media: https://raw.githubusercontent.com/rogenie/ia-social-media/main/2026-12/kit-promo/kit-promo-1.mp4 (silent file, no voiceover). Rotate if more kit-promo-N.mp4 files exist.
+- tiktokData: autoAddMusic true (she wants audio on every video), commercialContentOwnBrand true, isAigc false, title "Your family needs a code word".
+- Caption must OPEN with "#ad Intelligentia Antiqua makes this product." Never claim the kit prevents or stops scams. No price on slides or caption; point to "link in bio" (bio -> site, Safety Kit is in the header).
+- Renderer: tools/kit_promo_render.js (Playwright; text inside the TikTok safe zone).
+
+## Carousel copy style (Dec 9, 2026, her words: "the more layman's terms, genz vibe, quick and clear the better. People's attention span is literally 3 seconds")
+- Slide 1: a hook of 8 words or fewer that lands in 3 seconds.
+- Every slide: one idea, 15 words max, everyday words, no jargon. Fun Gen Z tone (1-2 slang words), see brand-voice-2026-12.md in memory.
+- Still cite the fact source on the slide that uses it. Last slide: one clear action + "link in bio".
 
 ## Rules (from Goddess Rogenie)
 - Every fact comes from the IA article it promotes (src/content/articles/*.mdx in rogenie/intelligentiaantiqua-site; use keyTakeaways + sources). Never invent stats.
