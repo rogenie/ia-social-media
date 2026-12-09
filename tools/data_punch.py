@@ -50,6 +50,18 @@ CAR={
  ("BUT","22–25s in AI-exposed jobs: down 19%.","Vs trend. A pattern, not proof of cause. Source: Stanford Digital Economy Lab"),
  ("THE MOVE","Use it on your real work. Never pay to get hired.",None),
  END],
+"ancient-or-ai-fake-history-videos":[
+ (SERIES,"The AI detector said 0%. It was AI.",None),
+ ("THE TEA","Humans caught it. Software didn’t.","Viral Noah’s Ark clip. Source: What the Fact, Oct 2026"),
+ ("THE TELL","Not the pixels. The paper trail.","Real finds name a team, a site and a paper."),
+ ("BEFORE YOU SHARE","Stop. Check who posted. Find the fact-check.","The SIFT method. Source: University of Washington"),
+ END],
+"ai-toys-for-kids":[
+ ("SI (AI) GIFTS","That cute AI toy? It’s listening.",None),
+ ("THE TEA","Some broke their own safety rules.","7 AI toys tested. Source: U.S. PIRG, Trouble in Toyland 2026"),
+ ("ALSO","One camera snapped pics nobody expected.","Source: U.S. PIRG, Trouble in Toyland 2026"),
+ ("ASK FIRST","Can you turn it off? Delete the recordings?","Questions the FTC and FBI point to."),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -59,4 +71,16 @@ CAP={
 "ai-holiday-shopping-scams":"That cute holiday shop might be fake 🎁 Microsoft says scammers can build one in minutes. Type the address yourself and pay with a credit card. Full guide + our family safety book: link in bio.",
 "what-is-ai":"Is AI actually smart? 🤔 It predicts the next likely word, and NIST calls a confident wrong answer confabulation. Treat every answer like a draft. Full guide: link in bio.",
 "will-ai-take-my-job":"Is AI coming for your job? 👀 For most jobs, not yet (International AI Safety Report 2026). First jobs for 22–25s in AI-exposed roles are down about 19% vs trend (Stanford). Never pay to get hired. Full guide: link in bio.",
+"ancient-or-ai-fake-history-videos":"The AI detector said 0% AI. It was AI 💀 On the viral Noah’s Ark clip, a detector scored it 0% likely AI, and human fact-checkers caught it anyway (What the Fact). The tell isn’t the pixels, it’s the paper trail: real finds name a team, a site and a paper. Real, artificial or ancient? 👇",
+"ai-toys-for-kids":"That cute AI toy? It’s listening 🧸 U.S. PIRG tested 7 AI toys: some guardrails broke down, and one camera took photos testers didn’t expect (Trouble in Toyland 2026). Before you wrap one, ask: can you turn the chatbot off, and can you delete the recordings?",
 }
+
+# Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
+# Every caption ends with the book line + disclosure; pins link straight to the book.
+BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG)}
+def book(slug): return BOOK.get(slug,("Our Family Safety Book",FSB))
+DISCLOSE="#ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases."
+def caption(slug,tags):
+    name,_=book(slug)
+    base=CAP[slug].replace(" Full guide + our password logbook: link in bio.","").replace(" Full guide + our family safety book: link in bio.","").replace(" Full guide: link in bio.","")
+    return f"{base} 📚 {name} on Amazon + the full guide: link in bio. {DISCLOSE} {tags}"
