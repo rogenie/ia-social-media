@@ -62,6 +62,18 @@ CAR={
  ("ALSO","One camera snapped pics nobody expected.","Source: U.S. PIRG, Trouble in Toyland 2026"),
  ("ASK FIRST","Can you turn it off? Delete the recordings?","Questions the FTC and FBI point to."),
  END],
+"what-is-an-ai-agent":[
+ ("SI (AI) EXPLAINED","Your AI can click buttons for you now.",None),
+ ("THE TEA","Chatbot tells you. Agent does it.","Source: International AI Safety Report 2026"),
+ ("PLOT TWIST","Hidden text on a page can hijack it.","At least one attack beat every frontier model tested. Source: NIST, 2026"),
+ ("THE MOVE","Payments + passwords? Your hand only.",None),
+ END],
+"when-will-agi-arrive":[
+ ("SI (AI) DEBATES","When does AI beat us at everything?",None),
+ ("THE TEA","Nobody knows. Fr.","Little expert consensus. Source: International AI Safety Report 2026"),
+ ("THE SURVEY","2,778 researchers: 50% chance by 2047.","10% by 2027. Source: Grace et al., Thousands of AI Authors"),
+ ("PLOT TWIST","That guess moved 13 years in one year.","So: a range, not a date. Source: Grace et al."),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -73,11 +85,13 @@ CAP={
 "will-ai-take-my-job":"Is AI coming for your job? 👀 For most jobs, not yet (International AI Safety Report 2026). First jobs for 22–25s in AI-exposed roles are down about 19% vs trend (Stanford). Never pay to get hired. Full guide: link in bio.",
 "ancient-or-ai-fake-history-videos":"The AI detector said 0% AI. It was AI 💀 On the viral Noah’s Ark clip, a detector scored it 0% likely AI, and human fact-checkers caught it anyway (What the Fact). The tell isn’t the pixels, it’s the paper trail: real finds name a team, a site and a paper. Real, artificial or ancient? 👇",
 "ai-toys-for-kids":"That cute AI toy? It’s listening 🧸 U.S. PIRG tested 7 AI toys: some guardrails broke down, and one camera took photos testers didn’t expect (Trouble in Toyland 2026). Before you wrap one, ask: can you turn the chatbot off, and can you delete the recordings?",
+"what-is-an-ai-agent":"Your AI can click buttons for you now 🤖 An AI agent takes actions toward a goal using tools like a web browser (International AI Safety Report 2026). Plot twist: hidden text on a web page can steer it, and NIST says at least one attack worked on every frontier model tested in a 2026 red-teaming contest. Keep payments and passwords for your own hand.",
+"when-will-agi-arrive":"When does AI beat humans at literally everything? 👀 Nobody knows. 2,778 published AI researchers gave a 50% chance by 2047 and 10% by 2027 (Grace et al.), and that 2047 guess moved 13 years earlier in a single year. A range, not a date.",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
 # Every caption ends with the book line + disclosure; pins link straight to the book.
-BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG)}
+BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG),"what-is-an-ai-agent":("The Large-Print Password & Account Logbook",LOG)}
 def book(slug): return BOOK.get(slug,("Our Family Safety Book",FSB))
 DISCLOSE="#ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases."
 def caption(slug,tags):
