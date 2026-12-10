@@ -72,6 +72,7 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Packs live in tools/data_ancient.py; render with `python3 tools/gen_ancient.py [slug]` (7 JPEG slides + PNG pin under 2026-12/<slug>/). Log each in log.json `ancient` (slug -> date used).
 - Exception to "facts come from the IA article": series facts may come from outside sources, but EVERY fact slide names its source, and the source must be in the research doc https://claude.ai/artifact/8DSUkAFcmAnfywv3tSykU1 or a reputable outlet you checked this run (museum, university, peer-reviewed paper, fact-checker, major newsroom). Never invent counts.
 - Framing: claim vs evidence. Never say aliens or a "lost race" built anything; credit the real builders. Never call a named person a fraud or liar; quote experts. Don't repost fake clips; describe them. Label any AI imagery; prefer text-only slides.
+- Site guide for the series: https://intelligentiaantiqua.com/articles/ancient-or-ai-fake-history-videos/ (live Wed Dec 16, 2026, ~4:10 AM PT; 404 before). From Dec 16 on, fake-content series posts link it.
 - Each series post links to a live IA guide (deepfake/fake-content -> ai-scams-voice-clones-and-deepfakes; claim-checking -> why-ai-makes-things-up; real ancient tech/myths -> what-is-ai or what-alignment-means). Once the site guide "Ancient or AI? How to spot fake history videos" is live, link that for fake-content posts.
 - Next topic ideas (all in the research doc): Talos the bronze robot, Pandora "a kind of AI agent" (Adrienne Mayor), Antikythera mechanism + the "jammed like a printer" preprint with its caveats, AI reading the Herculaneum scroll PHerc. 1667, Gunung Padang retraction, Göbekli Tepe (real, ~12,000 years old; lost-civilization claims lack evidence).
 
@@ -81,3 +82,20 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Slides 2-4: a few plain words each, Gen Z tone ("the tea", "plot twist"), source in the small line under any fact.
 - Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
 - Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
+
+## Instagram (connected Dec 9, 2026; Metricool brand 8660300 instagram "intelligentiaantiqua")
+- Every TikTok carousel also goes to Instagram as a carousel POST, same day 12:15 PM PT, as a separate Metricool post (provider instagram, instagramData type POST).
+- IG slides are 4:5 (1080x1350): `python3 tools/punch.py --ig <slug>` writes 2026-12/<slug>/ig/slide1-5.jpg. Never send the 9:16 TikTok slides to IG.
+- Caption = the TikTok caption (ends "link in bio") + hashtags.
+- Audio: Metricool's API only adds IG audio to Reels (audioConfiguration), not carousels. IG carousels go out silent unless she adds music in the IG app.
+- Pins and paused videos are unchanged. Don't touch other threads' videos (e.g. Lazy Girl).
+
+## Posting times (added Dec 9, 2026; her words: "Schedule it on the best times according to platform best for potential vitality")
+- Before scheduling, call Metricool getBestTimeToPostByNetwork (brand 8660300, America/Los_Angeles) for tiktok and instagram for the target day, and post carousels at that day's top hour. As of Dec 9 the data peaks at 10:00 AM PT every day on both (TikTok's next best: 6 PM and 12 PM).
+- Pinterest has no Metricool best-time data; pins stay 10:30 AM PT (inside Sprout Social's 10 AM-1 PM Pinterest window).
+- Videos (other threads, e.g. Lazy Girl / kit videos) use other slots such as 5:30-6 PM; never put two posts on the same network in the same hour.
+
+## Affiliate link on every post (added Dec 9, 2026; her words: "Make sure every post have affiliate link/s")
+- Carousels (TikTok + IG): caption = data_punch.caption(slug, tags) -> "📚 <book> on Amazon + the full guide: link in bio. #ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases." Book map in data_punch.BOOK (password/chatbot-privacy -> Logbook, else Family Safety Book).
+- Pins: pinLink = the Amazon book link with ?tag=intelligentiaantiqua82-20 (never just the article), text ends "Link: <book> on Amazon." + the disclosure.
+- Videos are owned by the other thread but follow the same rule.
