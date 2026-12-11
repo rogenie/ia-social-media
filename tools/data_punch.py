@@ -74,6 +74,12 @@ CAR={
  ("THE SURVEY","2,778 researchers: 50% chance by 2047.","10% by 2027. Source: Grace et al., Thousands of AI Authors"),
  ("PLOT TWIST","That guess moved 13 years in one year.","So: a range, not a date. Source: Grace et al."),
  END],
+"ai-gift-ideas":[
+ ("SI (AI) GIFTS","Your AI’s gift price might be wrong.",None),
+ ("THE TEA","Half of holiday shoppers planned to use AI.","49% this season. Source: National Retail Federation, Nov 2026"),
+ ("THE MOVE","Tell it who, what they love, budget, deadline.","Brief it like a friend. Get way better ideas."),
+ ("PLOT TWIST","Even OpenAI says prices can be off.","Check the store’s own page. Source: OpenAI, shopping research"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -87,6 +93,7 @@ CAP={
 "ai-toys-for-kids":"That cute AI toy? It’s listening 🧸 U.S. PIRG tested 7 AI toys: some guardrails broke down, and one camera took photos testers didn’t expect (Trouble in Toyland 2026). Before you wrap one, ask: can you turn the chatbot off, and can you delete the recordings?",
 "what-is-an-ai-agent":"Your AI can click buttons for you now 🤖 An AI agent takes actions toward a goal using tools like a web browser (International AI Safety Report 2026). Plot twist: hidden text on a web page can steer it, and NIST says at least one attack worked on every frontier model tested in a 2026 red-teaming contest. Keep payments and passwords for your own hand.",
 "when-will-agi-arrive":"When does AI beat humans at literally everything? 👀 Nobody knows. 2,778 published AI researchers gave a 50% chance by 2047 and 10% by 2027 (Grace et al.), and that 2047 guess moved 13 years earlier in a single year. A range, not a date.",
+"ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
