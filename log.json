@@ -11,7 +11,8 @@
         "what-is-ai": "2026-12-15",
         "ancient-or-ai-fake-history-videos": "2026-12-16",
         "ai-toys-for-kids": "2026-12-17",
-        "ai-gift-ideas": "2026-12-18"
+        "ai-gift-ideas": "2026-12-18",
+        "what-is-an-ai-agent": "2026-12-19"
     },
     "video": {
         "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
@@ -24,11 +25,10 @@
         "what-alignment-means": "2026-12-14",
         "what-is-ai": "2026-12-15"
     },
-    "scheduled_through": "2026-12-18",
-    "note": "Dec 11 run: filled Dec 18 (article carousel ai-gift-ideas TT+IG 10 AM, launch day, seasonal so ahead of other pending packs; series pin ancient-or-ai-fake-history-videos/pin 10:30). Videos paused. Next (Dec 19): carousel = series (needs a new ancient pack) or a pending article carousel with a series pin; pin = article.",
+    "scheduled_through": "2026-12-19",
+    "note": "Dec 12 run: no new articles. Filled Dec 19 (article carousel what-is-an-ai-agent TT+IG 10 AM, Metricool 465519068/465519085; series pin fake-history pin3 10:30, 465519104). Videos paused. Next (Dec 20): carousel = series (needs a NEW ancient pack, all 4 series carousels used) or pending when-will-agi-arrive/will-ai-take-my-job carousel with a series pin (none left unscheduled; render a new ancient pack); pin = article (extra_pins).",
     "pending_packs": {
         "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
-        "what-is-an-ai-agent": "rendered 2026-12-10: short/ + ig/ carousel, pin/pin2/pin3 (data_2026_12_10.py, data_punch.py); live Dec 11; book = Logbook",
         "when-will-agi-arrive": "rendered 2026-12-10: short/ + ig/ carousel, pin/pin2/pin3 (data_2026_12_10.py, data_punch.py); live Dec 14; never schedule before Dec 14"
     },
     "extra_pins": [
@@ -36,19 +36,21 @@
         "2026-12/what-is-ai/pin3.png",
         "2026-12/will-ai-take-my-job/pin2.png",
         "2026-12/will-ai-take-my-job/pin3.png",
-        "2026-12/ancient-or-ai-fake-history-videos/pin3.png",
         "2026-12/ai-toys-for-kids/pin.png",
         "2026-12/ai-toys-for-kids/pin2.png",
         "2026-12/ai-toys-for-kids/pin3.png",
         "2026-12/ai-gift-ideas/pin.png",
         "2026-12/ai-gift-ideas/pin2.png",
-        "2026-12/ai-gift-ideas/pin3.png"
+        "2026-12/ai-gift-ideas/pin3.png",
+        "2026-12/what-is-an-ai-agent/pin.png",
+        "2026-12/what-is-an-ai-agent/pin2.png",
+        "2026-12/what-is-an-ai-agent/pin3.png"
     ],
     "ancient": {
         "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
         "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
         "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
-        "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 unscheduled"
+        "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19"
     },
-    "instagram": "IG carousels (4:5, ig/ folder): Noah's Ark posted Dec 8 ~10:10 PM PT on her ask; Dec 11-15 at 12:15 PM PT mirror the TikTok carousels. Dec 18 ai-gift-ideas IG carousel 10 AM PT."
+    "instagram": "IG carousels (4:5, ig/ folder): Noah's Ark posted Dec 8 ~10:10 PM PT on her ask; Dec 11-15 at 12:15 PM PT mirror the TikTok carousels. Dec 18 ai-gift-ideas IG carousel 10 AM PT. Dec 19 what-is-an-ai-agent IG carousel 10 AM PT."
 }
