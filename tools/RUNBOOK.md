@@ -20,7 +20,7 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 - The "IA daily clip run" is switched off. If a run still fires, do nothing with her Drive clips and end with "Videos paused."
 - Do not schedule the rejected "favorite ways to use SI" clip.
 - Lifted only when project memory (social-pipeline.md) or this file says so.
-- ONE exception: the weekly Safety Kit promo video below.
+- Exceptions: the weekly Safety Kit promo video below, and the silent carousel YouTube Shorts (section "YouTube" at the end; no voice, no AI audio).
 
 ## Safety Kit promo video (Dec 9, 2026, her OK)
 Her mix: about 10% of videos are automated Safety Kit promos; the rest are her own raw clips with viral audio.
@@ -141,3 +141,12 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Only link a guide that is live on the post date (Queued articles rule).
 - No videos on FB from this pipeline while the VIDEO PAUSE stands (Lazy Girl FB Reels at 6 PM are the other thread's; never stack two FB posts in the same hour).
 - Backfill done Dec 13: FB carousels Dec 13-19 at 10 AM mirror the TT/IG ones; catch-ups for already-posted carousels at 12 PM: what-not-to-tell-ai-chatbots Dec 13, noahs-ark Dec 14, pyramid-city Dec 15. The pre-Dec 10 7-slide sets are retired and were not backfilled.
+
+## YouTube (added Dec 13, 2026; her ask: "All automatic: posting for 5 platforms")
+The 5 daily platforms are TikTok, Instagram, Facebook, Pinterest and YouTube. YouTube only takes video, so every day's carousel ALSO goes out as a silent YouTube Short.
+- Render: `python3 tools/short.py <slug>` -> 2026-12/<slug>/yt-short.mp4 (the 9:16 short/ slides, 3.2 s each with fades, ~16 s, silent track, no voiceover, no ElevenLabs). This is not an "automated voiced video", so the VIDEO PAUSE does not block it.
+- Schedule: provider youtube, same day as the carousel, 4:00 PM PT (Metricool getBestTimeToPostByNetwork youtube peaks 4 PM, 3 PM next). If a Lazy Girl Short already owns 4 PM that day, use 3:00 PM. autoPublish true.
+- youtubeData: type short, title = the TikTok title + " #shorts" (max 100 chars), privacy public, category EDUCATION, madeForKids false, isAiGeneratedContent false (designed text slides, nothing realistic or synthetic), tags from the carousel hashtags.
+- Text: the hook line + "Full guide: <live IA guide URL>" (or intelligentiaantiqua.com for series packs) + "📚 <book> on Amazon: <tagged link>" + "#ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases." + hashtags. Links in Shorts descriptions aren't clickable; keep them anyway. Only link a guide that is live on the post date.
+- Media: commit-SHA raw URL of yt-short.mp4. Record it in log.json "youtube".
+- Backfill done Dec 13: Shorts Dec 14-19 at 4 PM mirror the carousels (vending-machine, what-is-ai, fake-history-videos, ai-toys-for-kids, ai-gift-ideas, what-is-an-ai-agent).
