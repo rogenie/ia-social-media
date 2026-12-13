@@ -1,9 +1,16 @@
 # IA social pipeline runbook
 
-Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube, instagram @intelligentiaantiqua connected Dec 8). Timezone America/Los_Angeles.
-Brand: Metricool blogId 8660300 (facebook page 814295485106334, instagram, pinterest, tiktok, youtube). Timezone America/Los_Angeles.
+Brand: Metricool blogId 8660300 (facebook page 814295485106334, instagram @intelligentiaantiqua, pinterest, tiktok, youtube). Timezone America/Los_Angeles.
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
+
+## NO MANUAL APPROVAL (Dec 13, 2026; her words: "Make sure none of the automations requires manual approval from me")
+Every run finishes on its own. Nothing waits for her.
+- Posts: always `autoPublish: true` and `draft: false`. Never use notify mode (autoPublish false), Metricool drafts, createScheduledPostForReview / sendScheduledPostForReview, or "awaiting approval" statuses in sheets or docs.
+- No audio path is not a reason to wait for her: if Metricool can't add sound (TikTok VIDEOS reject autoAddMusic), publish anyway (silent or with the clip's own audio). She can still add a sound in the app if she wants; nothing depends on it.
+- This repo: each run pushes ONE branch and opens ONE PR to main, then squash-merges it itself before ending (gh api -X PUT repos/rogenie/ia-social-media/pulls/<n>/merge -f merge_method=squash). The repo has no CI checks; if any appear later, merge once they pass. Start from the latest main. If an earlier run left a PR open, merge it first (oldest first; on conflicts keep both sides of RUNBOOK.md and the newer side of log.json / data files). Never leave a PR for her.
+- Do not ask her to review captions, renders or schedules. Report what was scheduled in one short summary.
+- Not approvals, still hard limits: never spend money or buy credits, never sign up for services, never touch Stripe or change the Safety Kit offer, never share/delete in Drive. Keep the citation rule and the #ad / Amazon Associates disclosures. A standing pause she chose (VIDEO PAUSE below) is her decision, not an approval step: keep it until she lifts it.
 
 ## VIDEO PAUSE (Dec 8, 2026, overrides everything below and the run prompts)
 Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She finds the AI voiceover unnatural.
@@ -19,7 +26,7 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 Her mix: about 10% of videos are automated Safety Kit promos; the rest are her own raw clips with viral audio.
 - Slot: every SUNDAY 5:30 PM PT. TikTok only for now. Add an Instagram Reel with audioConfiguration once Instagram is in the IA brand. FB Reel / YT Short only once a licensed music track is baked in (none yet).
 - Media: https://raw.githubusercontent.com/rogenie/ia-social-media/main/2026-12/kit-promo/kit-promo-1.mp4 (silent file, no voiceover). Rotate if more kit-promo-N.mp4 files exist.
-- She wants audio on every video, but Metricool refuses autoAddMusic on TikTok VIDEOS (images/carousels only). So schedule with autoPublish FALSE: Metricool sends her phone a notification and she adds a trending sound in TikTok. tiktokData: commercialContentOwnBrand true, isAigc false, title "Your family needs a code word". First one scheduled Dec 13.
+- Schedule with autoPublish TRUE (changed Dec 13 per NO MANUAL APPROVAL; before that it used notify mode so she could add a trending sound). Metricool refuses autoAddMusic on TikTok VIDEOS (images/carousels only), so it posts without added music unless a licensed track is baked into the file. tiktokData: commercialContentOwnBrand true, isAigc false, autoAddMusic false, title "Your family needs a code word". First one: Dec 13 (Metricool uuid -6253461104986534293).
 - Caption must OPEN with "#ad Intelligentia Antiqua makes this product." Never claim the kit prevents or stops scams. No price on slides or caption; point to "link in bio" (bio -> site, Safety Kit is in the header).
 - Renderer: tools/kit_promo_render.js (Playwright; text inside the TikTok safe zone).
 
