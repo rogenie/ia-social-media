@@ -25,14 +25,13 @@
   "what-alignment-means": "2026-12-14",
   "what-is-ai": "2026-12-15"
  },
- "scheduled_through": "2026-12-19",
- "note": "Dec 12 run: no new articles. Filled Dec 19 (article carousel what-is-an-ai-agent TT+IG 10 AM, Metricool 465519068/465519085; series pin fake-history pin3 10:30, 465519104). Videos paused. Next (Dec 20): carousel = series (needs a NEW ancient pack, all 4 series carousels used) or pending when-will-agi-arrive/will-ai-take-my-job carousel with a series pin (none left unscheduled; render a new ancient pack); pin = article (extra_pins).",
+ "scheduled_through": "2026-12-20",
+ "note": "Dec 13 run: no new articles. Filled Dec 20: series carousel ancient-or-ai-antikythera (new pack, sources Computer History Museum + Tony Freeth/Scientific American) TT 10 AM + FB 10 AM + YT Short 4 PM; article pin what-is-ai/pin2 10:30 (466609808); kit promo 5:30 PM. Videos paused (no voiceover). Next (Dec 21): carousel = article (pending when-will-agi-arrive or will-ai-take-my-job short/ carousels), pin = series (antikythera pin.png).",
  "pending_packs": {
   "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
   "when-will-agi-arrive": "rendered 2026-12-10: short/ + ig/ carousel, pin/pin2/pin3 (data_2026_12_10.py, data_punch.py); live Dec 14; never schedule before Dec 14"
  },
  "extra_pins": [
-  "2026-12/what-is-ai/pin2.png",
   "2026-12/what-is-ai/pin3.png",
   "2026-12/will-ai-take-my-job/pin2.png",
   "2026-12/will-ai-take-my-job/pin3.png",
@@ -50,9 +49,11 @@
   "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
   "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
   "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
-  "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19"
+  "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19",
+  "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin.png unscheduled (use for a later series pin slot)"
  },
  "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
- "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel.",
- "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel."
+ "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790.",
+ "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835.",
+ "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4)."
 }
