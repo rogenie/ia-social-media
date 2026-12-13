@@ -52,7 +52,7 @@
   "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
   "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19"
  },
- "instagram": "IG carousels (4:5, ig/ folder): Noah's Ark posted Dec 8 ~10:10 PM PT on her ask; Dec 11-15 at 12:15 PM PT mirror the TikTok carousels. Dec 18 ai-gift-ideas IG carousel 10 AM PT. Dec 19 what-is-an-ai-agent IG carousel 10 AM PT.",
+ "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel.",
  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel."
 }
