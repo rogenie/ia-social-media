@@ -1,0 +1,9 @@
+# Dec 11, 2026 run: pins for queued guide ai-gift-ideas (live Dec 18). Facts from its keyTakeaways + sources.
+FSB="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_BEG="275915983360250543"   # Super Intelligence (AI) for Beginners
+PACKS=[
+dict(slug="ai-gift-ideas",board=B_BEG,book=FSB,bookname="Our Family Safety Book",live="2026-12-18",
+ pins=[dict(kicker="SI (AI) FOR BEGINNERS",head="Brief AI like a friend. Get better gift ideas.",sub="Use an SI (AI) chatbot as a brainstorm partner, not a cashier.",card="TELL IT FIRST",items=["Who the gift is for.","What they love (and already own).","Your budget and deadline."],title="How to get better gift ideas from AI: brief it like a friend",text="Use an SI (AI) chatbot as a brainstorm partner, not a cashier. Tell it who the gift is for, what they love and already own, your budget and your deadline."),
+  dict(kicker="SI (AI) FOR BEGINNERS",head="That price in the chat? Check the store.",sub="OpenAI says its own shopping research feature might make mistakes about price and availability.",card="BEFORE YOU BUY",items=["Open the store’s own page.","Confirm the price.","Confirm it’s in stock."],title="AI gift shopping: check the price on the store's own page",text="OpenAI says its ChatGPT shopping research feature might make mistakes about price and availability. Treat a price in a chat as a lead and check the store's own page."),
+  dict(kicker="SI (AI) FOR BEGINNERS",head="See “Sponsored” in a chatbot? That’s an ad.",sub="OpenAI says ads in ChatGPT are labeled Sponsored and kept separate from the answer.",card="SPOT THE AD",items=["Look for the Sponsored label.","Ads sit apart from the answer.","Your budget still rules."],title="Ads in ChatGPT: how to spot the Sponsored label",text="OpenAI says ads in ChatGPT are labeled Sponsored and kept separate from the answer. Learn to spot the label while you shop for gifts.")]),
+]
