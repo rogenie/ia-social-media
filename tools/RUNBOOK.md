@@ -1,8 +1,15 @@
 # IA social pipeline runbook
 
-Brand: Metricool blogId 8660300 (facebook page 814295485106334, instagram @intelligentiaantiqua, pinterest, tiktok, youtube). Timezone America/Los_Angeles.
+Brand: Metricool blogId 8660300 (facebook page 814295485106334, pinterest, tiktok, youtube; instagram is connected but NEVER automated, see below). Timezone America/Los_Angeles.
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
+
+## NO INSTAGRAM (Dec 13, 2026; her words: "do not include that platform in any automation. I post there manually")
+Overrides every other section and every run prompt.
+- Never schedule, publish or draft anything to Instagram (no IG carousels, Reels, Stories, Trial Reels). No "instagram" provider in any Metricool post, including Lazy Girl and the Safety Kit promo.
+- Don't render ig/ slides just for Instagram. The 4:5 ig/ slides are still used for the Facebook carousel posts.
+- Automated daily platforms are: TikTok, Facebook, Pinterest, YouTube.
+- Dec 13: all scheduled IG posts (Dec 13-19 carousels) were set to Metricool drafts and IG was removed from the Dec 13 Lazy Girl Day 5 post. Never reschedule those drafts.
 
 ## NO MANUAL APPROVAL (Dec 13, 2026; her words: "Make sure none of the automations requires manual approval from me")
 Every run finishes on its own. Nothing waits for her.
@@ -24,7 +31,7 @@ Goddess Rogenie: "Pause on automated videos for now, carousels keep going." She 
 
 ## Safety Kit promo video (Dec 9, 2026, her OK)
 Her mix: about 10% of videos are automated Safety Kit promos; the rest are her own raw clips with viral audio.
-- Slot: every SUNDAY 5:30 PM PT. TikTok only for now. Add an Instagram Reel with audioConfiguration once Instagram is in the IA brand. FB Reel / YT Short only once a licensed music track is baked in (none yet).
+- Slot: every SUNDAY 5:30 PM PT. TikTok only for now. No Instagram (NO INSTAGRAM rule). FB Reel / YT Short only once a licensed music track is baked in (none yet).
 - Media: https://raw.githubusercontent.com/rogenie/ia-social-media/main/2026-12/kit-promo/kit-promo-1.mp4 (silent file, no voiceover). Rotate if more kit-promo-N.mp4 files exist.
 - Schedule with autoPublish TRUE (changed Dec 13 per NO MANUAL APPROVAL; before that it used notify mode so she could add a trending sound). Metricool refuses autoAddMusic on TikTok VIDEOS (images/carousels only), so it posts without added music unless a licensed track is baked into the file. tiktokData: commercialContentOwnBrand true, isAigc false, autoAddMusic false, title "Your family needs a code word". First one: Dec 13 (Metricool uuid -6253461104986534293).
 - Caption must OPEN with "#ad Intelligentia Antiqua makes this product." Never claim the kit prevents or stops scams. No price on slides or caption; point to "link in bio" (bio -> site, Safety Kit is in the header).
@@ -91,7 +98,7 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Slide 5: "Full guide + our book: link in bio." NO prices anywhere. Captions end with "link in bio" too.
 - Audio: every TikTok carousel gets tiktokData.autoAddMusic true (Metricool's only API music option for TikTok photo posts).
 
-## Instagram (connected Dec 9, 2026; Metricool brand 8660300 instagram "intelligentiaantiqua")
+## Instagram (RETIRED Dec 13, 2026: see NO INSTAGRAM; historical notes only) (connected Dec 9, 2026; Metricool brand 8660300 instagram "intelligentiaantiqua")
 - Every TikTok carousel also goes to Instagram as a carousel POST, same day 12:15 PM PT, as a separate Metricool post (provider instagram, instagramData type POST).
 - IG slides are 4:5 (1080x1350): `python3 tools/punch.py --ig <slug>` writes 2026-12/<slug>/ig/slide1-5.jpg. Never send the 9:16 TikTok slides to IG.
 - Caption = the TikTok caption (ends "link in bio") + hashtags.
@@ -125,8 +132,8 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
   Hook (from Dec 8, Day 3 on): she may give the on-screen hook herself, e.g. "Day N exploiting AI so I can stay lazy" - use her words as given; keep building on it (Day N+1).
   Tips that involve AI buying for you: add the NY AG safety step (limit access, spending limits, approve before it pays) and never suggest pasting a card into a chat.
   Drive (her standing ask): save EVERY raw clip and edited cut to IA Daily Video Drop > Lazy Girl AI Tips > Raw (1bmVm3qPnPop-QGuthAv9_fbJkO0oVAKe) and Edited (1K8zT-PP2JC0Km_Y_1zQdf7WyHwtH-kl1). Never compress her raw; if one is too big to upload (~17 MB connector limit), tell her which.
-  Instagram: also post each Lazy Girl video as an IG REEL (instagramData type REEL, showReelOnFeed true, autoPublish true, same text), same time as TikTok. Her own reels do well on IG.
-  PLATFORMS + TIMES (her ask Dec 9): every Lazy Girl video goes to TikTok, IG Reel, Facebook Reel AND YouTube Short, autoPublish true, one per day. Time = each network's top hour from getBestTimeToPostByNetwork for that day (Dec 10-13 data: TikTok/IG/FB top 10 AM PT, YouTube 4 PM PT). Never stack two posts on the same network at the same time: carousels own 10 AM on TikTok/IG, so Lazy Girl TikTok+IG+FB go at the 2nd-best hour, 6:00 PM PT; YouTube Short 4:00 PM PT. Group networks sharing a time into one post. YouTube: youtubeData type short, title "Day N of exploiting AI so I can stay lazy 🛌 #shorts", category HOWTO_STYLE, madeForKids false. Facebook: facebookData type REEL, title "Day N of exploiting AI so I can stay lazy".
+  Instagram: RETIRED Dec 13 (NO INSTAGRAM; she posts there herself). Old rule was: also post each Lazy Girl video as an IG REEL (instagramData type REEL, showReelOnFeed true, autoPublish true, same text), same time as TikTok. Her own reels do well on IG.
+  PLATFORMS + TIMES (her ask Dec 9): every Lazy Girl video goes to TikTok, Facebook Reel AND YouTube Short (no Instagram since Dec 13), autoPublish true, one per day. Time = each network's top hour from getBestTimeToPostByNetwork for that day (Dec 10-13 data: TikTok/IG/FB top 10 AM PT, YouTube 4 PM PT). Never stack two posts on the same network at the same time: carousels own 10 AM on TikTok/IG, so Lazy Girl TikTok+IG+FB go at the 2nd-best hour, 6:00 PM PT; YouTube Short 4:00 PM PT. Group networks sharing a time into one post. YouTube: youtubeData type short, title "Day N of exploiting AI so I can stay lazy 🛌 #shorts", category HOWTO_STYLE, madeForKids false. Facebook: facebookData type REEL, title "Day N of exploiting AI so I can stay lazy".
   AFFILIATE LINK ON EVERY POST (her ask Dec 9: "Make sure every post have affiliate link/s"): before the "Comment the app..." line add
     📚 <book pitch tied to the tip> (link in bio): https://www.amazon.com/dp/<ASIN>?tag=intelligentiaantiqua82-20
     #ad · As an Amazon Associate I earn from qualifying purchases.
@@ -143,7 +150,7 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Backfill done Dec 13: FB carousels Dec 13-19 at 10 AM mirror the TT/IG ones; catch-ups for already-posted carousels at 12 PM: what-not-to-tell-ai-chatbots Dec 13, noahs-ark Dec 14, pyramid-city Dec 15. The pre-Dec 10 7-slide sets are retired and were not backfilled.
 
 ## YouTube (added Dec 13, 2026; her ask: "All automatic: posting for 5 platforms")
-The 5 daily platforms are TikTok, Instagram, Facebook, Pinterest and YouTube. YouTube only takes video, so every day's carousel ALSO goes out as a silent YouTube Short.
+Automated daily platforms are TikTok, Facebook, Pinterest and YouTube (she posts Instagram herself). YouTube only takes video, so every day's carousel ALSO goes out as a silent YouTube Short.
 - Render: `python3 tools/short.py <slug>` -> 2026-12/<slug>/yt-short.mp4 (the 9:16 short/ slides, 3.2 s each with fades, ~16 s, silent track, no voiceover, no ElevenLabs). This is not an "automated voiced video", so the VIDEO PAUSE does not block it.
 - Schedule: provider youtube, same day as the carousel, 4:00 PM PT (Metricool getBestTimeToPostByNetwork youtube peaks 4 PM, 3 PM next). If a Lazy Girl Short already owns 4 PM that day, use 3:00 PM. autoPublish true.
 - youtubeData: type short, title = the TikTok title + " #shorts" (max 100 chars), privacy public, category EDUCATION, madeForKids false, isAiGeneratedContent false (designed text slides, nothing realistic or synthetic), tags from the carousel hashtags.

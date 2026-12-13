@@ -1,5 +1,5 @@
 # Render short-form carousels from data_punch.py: 5 JPEG slides, huge text, TikTok safe zone.
-# python3 tools/punch.py [--ig] [slug ...]   (--ig: Instagram 4:5 into <slug>/ig/)
+# python3 tools/punch.py [--ig] [slug ...]   (--ig: 4:5 into <slug>/ig/, used for Facebook posts; never posted to Instagram since Dec 13)
 import sys, os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import render as R
