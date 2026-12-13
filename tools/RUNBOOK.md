@@ -1,6 +1,6 @@
 # IA social pipeline runbook
 
-Brand: Metricool blogId 8660300 (facebook, pinterest, tiktok, youtube; no Instagram yet). Timezone America/Los_Angeles.
+Brand: Metricool blogId 8660300 (facebook page 814295485106334, instagram, pinterest, tiktok, youtube). Timezone America/Los_Angeles.
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
 
@@ -99,3 +99,11 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - Carousels (TikTok + IG): caption = data_punch.caption(slug, tags) -> "📚 <book> on Amazon + the full guide: link in bio. #ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases." Book map in data_punch.BOOK (password/chatbot-privacy -> Logbook, else Family Safety Book).
 - Pins: pinLink = the Amazon book link with ?tag=intelligentiaantiqua82-20 (never just the article), text ends "Link: <book> on Amazon." + the disclosure.
 - Videos are owned by the other thread but follow the same rule.
+
+## Facebook (added Dec 13, 2026; her ask: "Backfill Facebook")
+- Every carousel that goes to TikTok + IG ALSO goes to the IA Facebook Page as a separate Metricool post: provider facebook, facebookData type POST, same day, 10:00 AM PT (Metricool getBestTimeToPostByNetwork facebook peaks at 10 AM every day; 12 PM is next best).
+- Media: the 4:5 IG slides (2026-12/<slug>/ig/slide1-5.jpg), commit-SHA raw URLs.
+- Caption: Facebook links are clickable, so no "link in bio". Build it with `python3 tools/fb.py <slug> "<tiktok caption>" <guide_url> <YYYY-MM-DDTHH:MM:SS>` (prints the Metricool info JSON): hook text + "Full guide: <live IA guide URL>" + "📚 <book> on Amazon: <tagged link>" + the #ad #CommissionsEarned disclosure + tags. Same guide/book mapping as the carousel (data_ancient link for series packs; data_punch.BOOK for the book).
+- Only link a guide that is live on the post date (Queued articles rule).
+- No videos on FB from this pipeline while the VIDEO PAUSE stands (Lazy Girl FB Reels at 6 PM are the other thread's; never stack two FB posts in the same hour).
+- Backfill done Dec 13: FB carousels Dec 13-19 at 10 AM mirror the TT/IG ones; catch-ups for already-posted carousels at 12 PM: what-not-to-tell-ai-chatbots Dec 13, noahs-ark Dec 14, pyramid-city Dec 15. The pre-Dec 10 7-slide sets are retired and were not backfilled.
