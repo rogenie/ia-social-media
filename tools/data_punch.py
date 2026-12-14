@@ -86,6 +86,12 @@ CAR={
  ("THE MOVE","Tell it who, what they love, budget, deadline.","Brief it like a friend. Get way better ideas."),
  ("PLOT TWIST","Even OpenAI says prices can be off.","Check the store’s own page. Source: OpenAI, shopping research"),
  END],
+"can-ai-do-my-taxes":[
+ ("SI (AI) + TAXES","Can AI do your taxes?",None),
+ ("THE TEA","Aced the quiz. Botched real returns.","One standard deduction: off by nearly $3,000. Source: NerdWallet, March 2026"),
+ ("EVEN THE IRS","Verify any numbers AI gives you.","Source: IRS Dirty Dozen tax scams list, 2026"),
+ ("NEVER PASTE","Your SSN. Your W-2. Your bank numbers.","Source: NY Department of State, Nov 2026"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -101,6 +107,7 @@ CAP={
 "when-will-agi-arrive":"When does AI beat humans at literally everything? 👀 Nobody knows. 2,778 published AI researchers gave a 50% chance by 2047 and 10% by 2027 (Grace et al.), and that 2047 guess moved 13 years earlier in a single year. A range, not a date.",
 "ancient-or-ai-antikythera":"A 2,000-year-old computer?? 🏛️ Real. The Antikythera mechanism, found in a shipwreck off Greece in 1901, used gears to predict eclipses (Computer History Museum). Nothing this advanced shows up for at least 1,000 years after (Tony Freeth, Scientific American). Real, artificial or ancient? 👇",
 "ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
+"can-ai-do-my-taxes":"Can AI do your taxes? 🧾 Great tutor, bad preparer. In NerdWallet’s March 2026 test, chatbots nearly aced textbook tax questions, then one gave a standard deduction off by nearly $3,000. The IRS says verify any numbers AI gives you (Dirty Dozen 2026). And keep your SSN and W-2 out of the chat.",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
