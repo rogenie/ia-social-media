@@ -1,59 +1,64 @@
 {
- "pack": {
-  "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
-  "ai-investment-scams": "2026-12-08",
-  "how-to-ask-a-clear-question": "2026-12-09",
-  "how-to-use-an-ai-assistant": "2026-12-10",
-  "what-not-to-tell-ai-chatbots": "2026-12-11",
-  "why-ai-makes-things-up": "2026-12-12",
-  "ai-holiday-shopping-scams": "2026-12-13",
-  "what-alignment-means": "2026-12-14",
-  "what-is-ai": "2026-12-15",
-  "ancient-or-ai-fake-history-videos": "2026-12-16",
-  "ai-toys-for-kids": "2026-12-17",
-  "ai-gift-ideas": "2026-12-18",
-  "what-is-an-ai-agent": "2026-12-19"
- },
- "video": {
-  "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
-  "ai-investment-scams": "2026-12-08",
-  "how-to-ask-a-clear-question": "2026-12-09",
-  "how-to-use-an-ai-assistant": "2026-12-10",
-  "what-not-to-tell-ai-chatbots": "2026-12-11",
-  "why-ai-makes-things-up": "2026-12-12",
-  "ai-holiday-shopping-scams": "2026-12-13",
-  "what-alignment-means": "2026-12-14",
-  "what-is-ai": "2026-12-15"
- },
- "scheduled_through": "2026-12-20",
- "note": "Dec 13 run: no new articles. Filled Dec 20: series carousel ancient-or-ai-antikythera (new pack, sources Computer History Museum + Tony Freeth/Scientific American) TT 10 AM + FB 10 AM + YT Short 4 PM; article pin what-is-ai/pin2 10:30 (466609808); kit promo 5:30 PM. Videos paused (no voiceover). Next (Dec 21): carousel = article (pending when-will-agi-arrive or will-ai-take-my-job short/ carousels), pin = series (antikythera pin.png).",
- "pending_packs": {
-  "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
-  "when-will-agi-arrive": "rendered 2026-12-10: short/ + ig/ carousel, pin/pin2/pin3 (data_2026_12_10.py, data_punch.py); live Dec 14; never schedule before Dec 14"
- },
- "extra_pins": [
-  "2026-12/what-is-ai/pin3.png",
-  "2026-12/will-ai-take-my-job/pin2.png",
-  "2026-12/will-ai-take-my-job/pin3.png",
-  "2026-12/ai-toys-for-kids/pin.png",
-  "2026-12/ai-toys-for-kids/pin2.png",
-  "2026-12/ai-toys-for-kids/pin3.png",
-  "2026-12/ai-gift-ideas/pin.png",
-  "2026-12/ai-gift-ideas/pin2.png",
-  "2026-12/ai-gift-ideas/pin3.png",
-  "2026-12/what-is-an-ai-agent/pin.png",
-  "2026-12/what-is-an-ai-agent/pin2.png",
-  "2026-12/what-is-an-ai-agent/pin3.png"
- ],
- "ancient": {
-  "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
-  "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
-  "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
-  "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19",
-  "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin.png unscheduled (use for a later series pin slot)"
- },
- "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
- "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790.",
- "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835.",
- "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4)."
+  "pack": {
+    "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
+    "ai-investment-scams": "2026-12-08",
+    "how-to-ask-a-clear-question": "2026-12-09",
+    "how-to-use-an-ai-assistant": "2026-12-10",
+    "what-not-to-tell-ai-chatbots": "2026-12-11",
+    "why-ai-makes-things-up": "2026-12-12",
+    "ai-holiday-shopping-scams": "2026-12-13",
+    "what-alignment-means": "2026-12-14",
+    "what-is-ai": "2026-12-15",
+    "ancient-or-ai-fake-history-videos": "2026-12-16",
+    "ai-toys-for-kids": "2026-12-17",
+    "ai-gift-ideas": "2026-12-18",
+    "what-is-an-ai-agent": "2026-12-19",
+    "when-will-agi-arrive": "2026-12-21",
+    "can-ai-do-my-taxes": "rendered 2026-12-14 (pending)"
+  },
+  "video": {
+    "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
+    "ai-investment-scams": "2026-12-08",
+    "how-to-ask-a-clear-question": "2026-12-09",
+    "how-to-use-an-ai-assistant": "2026-12-10",
+    "what-not-to-tell-ai-chatbots": "2026-12-11",
+    "why-ai-makes-things-up": "2026-12-12",
+    "ai-holiday-shopping-scams": "2026-12-13",
+    "what-alignment-means": "2026-12-14",
+    "what-is-ai": "2026-12-15"
+  },
+  "scheduled_through": "2026-12-21",
+  "note": "Dec 14 run: new guide can-ai-do-my-taxes (live Dec 21) pack rendered, pending. Filled Dec 21: article carousel when-will-agi-arrive TT 10 AM (468295475) + FB 10 AM (468295516) + YT Short 4 PM (468295545); series pin antikythera 10:30 (468295593). Videos paused (no voiceover). Next (Dec 22): carousel = series (all 5 packs used: render a new Ancient or AI? pack, e.g. Talos or Herculaneum scroll), pin = article (can-ai-do-my-taxes pin.png, live Dec 21). will-ai-take-my-job short/ carousel still pending.",
+  "pending_packs": {
+    "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
+    "can-ai-do-my-taxes": "rendered 2026-12-14: short/ + ig/ carousel, yt-short.mp4, pin/pin2/pin3 (data_2026_12_14.py, data_punch.py); Beginners board, Family Safety Book; live Dec 21, never schedule before Dec 21"
+  },
+  "extra_pins": [
+    "2026-12/what-is-ai/pin3.png",
+    "2026-12/will-ai-take-my-job/pin2.png",
+    "2026-12/will-ai-take-my-job/pin3.png",
+    "2026-12/ai-toys-for-kids/pin.png",
+    "2026-12/ai-toys-for-kids/pin2.png",
+    "2026-12/ai-toys-for-kids/pin3.png",
+    "2026-12/ai-gift-ideas/pin.png",
+    "2026-12/ai-gift-ideas/pin2.png",
+    "2026-12/ai-gift-ideas/pin3.png",
+    "2026-12/what-is-an-ai-agent/pin.png",
+    "2026-12/what-is-an-ai-agent/pin2.png",
+    "2026-12/what-is-an-ai-agent/pin3.png",
+    "2026-12/when-will-agi-arrive/pin.png",
+    "2026-12/when-will-agi-arrive/pin2.png",
+    "2026-12/when-will-agi-arrive/pin3.png"
+  ],
+  "ancient": {
+    "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
+    "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
+    "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
+    "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19",
+    "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin 2026-12-21 (468295593)"
+  },
+  "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
+  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516.",
+  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545.",
+  "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4)."
 }
