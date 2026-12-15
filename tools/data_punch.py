@@ -80,6 +80,12 @@ CAR={
  ("HOW","30 surviving gears. Teeth as tiny as 1.5 mm.","Source: Tony Freeth, Scientific American"),
  ("PLOT TWIST","Nothing this advanced for 1,000+ years after.","Source: Tony Freeth, Scientific American"),
  END],
+"ancient-or-ai-talos":[
+ (SERIES,"A giant bronze robot guarding Greece??",None),
+ ("THE TEA","Ancient myth. His name: Talos.","Built by the god Hephaestus, first mentioned ~700 B.C. Source: Stanford News"),
+ ("HIS JOB","Lap Crete 3x a day. Yeet boulders at ships.","Source: Stanford News, Adrienne Mayor"),
+ ("PLOT TWIST","Medea took him down by pulling ONE bolt.","Source: Argonautica, via Stanford News"),
+ END],
 "ai-gift-ideas":[
  ("SI (AI) GIFTS","Your AI’s gift price might be wrong.",None),
  ("THE TEA","Half of holiday shoppers planned to use AI.","49% this season. Source: National Retail Federation, Nov 2026"),
@@ -105,6 +111,7 @@ CAP={
 "ai-toys-for-kids":"That cute AI toy? It’s listening 🧸 U.S. PIRG tested 7 AI toys: some guardrails broke down, and one camera took photos testers didn’t expect (Trouble in Toyland 2026). Before you wrap one, ask: can you turn the chatbot off, and can you delete the recordings?",
 "what-is-an-ai-agent":"Your AI can click buttons for you now 🤖 An AI agent takes actions toward a goal using tools like a web browser (International AI Safety Report 2026). Plot twist: hidden text on a web page can steer it, and NIST says at least one attack worked on every frontier model tested in a 2026 red-teaming contest. Keep payments and passwords for your own hand.",
 "when-will-agi-arrive":"When does AI beat humans at literally everything? 👀 Nobody knows. 2,778 published AI researchers gave a 50% chance by 2047 and 10% by 2027 (Grace et al.), and that 2047 guess moved 13 years earlier in a single year. A range, not a date.",
+"ancient-or-ai-talos":"A giant bronze robot guarding Greece?? 🤖 Ancient, and a myth. Talos was a bronze giant built by the god Hephaestus to guard Crete, first mentioned around 700 B.C. by Hesiod (Stanford News). Plot twist: Medea took him down by pulling one bolt at his ankle. 2,700 years later we still ask: how do you control a powerful machine? Real, artificial or ancient? 👇",
 "ancient-or-ai-antikythera":"A 2,000-year-old computer?? 🏛️ Real. The Antikythera mechanism, found in a shipwreck off Greece in 1901, used gears to predict eclipses (Computer History Museum). Nothing this advanced shows up for at least 1,000 years after (Tony Freeth, Scientific American). Real, artificial or ancient? 👇",
 "ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
 "can-ai-do-my-taxes":"Can AI do your taxes? 🧾 Great tutor, bad preparer. In NerdWallet’s March 2026 test, chatbots nearly aced textbook tax questions, then one gave a standard deduction off by nearly $3,000. The IRS says verify any numbers AI gives you (Dirty Dozen 2026). And keep your SSN and W-2 out of the chat.",
