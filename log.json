@@ -27,11 +27,11 @@
     "what-alignment-means": "2026-12-14",
     "what-is-ai": "2026-12-15"
   },
-  "scheduled_through": "2026-12-21",
-  "note": "Dec 14 run: new guide can-ai-do-my-taxes (live Dec 21) pack rendered, pending. Filled Dec 21: article carousel when-will-agi-arrive TT 10 AM (468295475) + FB 10 AM (468295516) + YT Short 4 PM (468295545); series pin antikythera 10:30 (468295593). Videos paused (no voiceover). Next (Dec 22): carousel = series (all 5 packs used: render a new Ancient or AI? pack, e.g. Talos or Herculaneum scroll), pin = article (can-ai-do-my-taxes pin.png, live Dec 21). will-ai-take-my-job short/ carousel still pending.",
+  "scheduled_through": "2026-12-22",
+  "note": "Dec 15 run: Filled Dec 22: series carousel ancient-or-ai-talos (new pack, Stanford News source) TT 10 AM + FB 10 AM + YT Short 4 PM; article pin can-ai-do-my-taxes 10:30. Videos paused (no voiceover). Next (Dec 23): carousel = article (can-ai-do-my-taxes short/ or will-ai-take-my-job short/), pin = series (ancient-or-ai-talos/pin.png).",
   "pending_packs": {
     "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
-    "can-ai-do-my-taxes": "rendered 2026-12-14: short/ + ig/ carousel, yt-short.mp4, pin/pin2/pin3 (data_2026_12_14.py, data_punch.py); Beginners board, Family Safety Book; live Dec 21, never schedule before Dec 21"
+    "can-ai-do-my-taxes": "pin.png scheduled 2026-12-22 (470026148); short/ carousel + yt-short + pin2/pin3 still to schedule (live Dec 21, Family Safety Book)"
   },
   "extra_pins": [
     "2026-12/what-is-ai/pin3.png",
@@ -55,10 +55,11 @@
     "ancient-or-ai-pyramid-city": "carousel 2026-12-12, pin 2026-12-13",
     "ancient-or-ai-vending-machine": "carousel 2026-12-14, pin 2026-12-15",
     "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19",
-    "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin 2026-12-21 (468295593)"
+    "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin 2026-12-21 (468295593)",
+    "ancient-or-ai-talos": "carousel 2026-12-22 (TT 470026063, FB 470026092, YT Short 470026121); pin.png unscheduled"
   },
   "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
-  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516.",
-  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545.",
+  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516. Dec 22 talos 470026092.",
+  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545. Dec 22 talos 470026121.",
   "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4)."
 }
