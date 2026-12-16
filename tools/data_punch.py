@@ -98,6 +98,12 @@ CAR={
  ("EVEN THE IRS","Verify any numbers AI gives you.","Source: IRS Dirty Dozen tax scams list, 2026"),
  ("NEVER PASTE","Your SSN. Your W-2. Your bank numbers.","Source: NY Department of State, Nov 2026"),
  END],
+"is-ai-conscious":[
+ ("SI (AI) + FEELINGS","Is your chatbot alive??",None),
+ ("THE TEA","Nope. No current AI is conscious.","19 researchers incl. Yoshua Bengio. Source: 2023 review, arXiv"),
+ ("PLOT TWIST","2 in 3 people think it might be.","300 US adults. Source: Neuroscience of Consciousness, 2024"),
+ ("WHY","It learned to talk from us. Mirror, not mind.","Chatbots can mimic human emotions. Source: FTC, Sept 2025"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -115,6 +121,7 @@ CAP={
 "ancient-or-ai-antikythera":"A 2,000-year-old computer?? 🏛️ Real. The Antikythera mechanism, found in a shipwreck off Greece in 1901, used gears to predict eclipses (Computer History Museum). Nothing this advanced shows up for at least 1,000 years after (Tony Freeth, Scientific American). Real, artificial or ancient? 👇",
 "ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
 "can-ai-do-my-taxes":"Can AI do your taxes? 🧾 Great tutor, bad preparer. In NerdWallet’s March 2026 test, chatbots nearly aced textbook tax questions, then one gave a standard deduction off by nearly $3,000. The IRS says verify any numbers AI gives you (Dirty Dozen 2026). And keep your SSN and W-2 out of the chat.",
+"is-ai-conscious":"Is your chatbot alive?? 👀 Nope. A 2023 review by 19 researchers, including Yoshua Bengio, concluded no current AI systems are conscious (arXiv). Plot twist: about 2 in 3 of 300 US adults gave ChatGPT some chance of being conscious (Neuroscience of Consciousness, 2024). It learned to talk from us: a mirror, not a mind. Enjoy the chat, keep your big decisions and your secrets for real people.",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").

@@ -1,0 +1,11 @@
+# Dec 16, 2026 run: pins for the queued guide is-ai-conscious (live Dec 23).
+# Facts from the guide's keyTakeaways + sources (Butlin et al. 2023 arXiv review,
+# Colombatto & Fleming 2024 Neuroscience of Consciousness, FTC Sept 2025).
+FSB="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_EXP="275915983360250546"   # SI (AI) Explained
+PACKS=[
+dict(slug="is-ai-conscious",board=B_EXP,book=FSB,bookname="Our Family Safety Book",live="2026-12-23",
+ pins=[dict(kicker="SI (AI) + FEELINGS",head="Is your chatbot conscious? Researchers say no.",sub="A 2023 review by 19 researchers, including Yoshua Bengio: “no current AI systems are conscious.”",card="WHY IT SOUNDS ALIVE",items=["It learned to write from human words.","It predicts the next likely word.","Warm words are its design."],title="Is your chatbot conscious? Researchers say no",text="A 2023 review by 19 researchers, including Yoshua Bengio, concluded that no current AI systems are conscious. Chatbots sound alive because they learned to write from human words. A mirror, not a mind."),
+  dict(kicker="SI (AI) + FEELINGS",head="2 in 3 people think ChatGPT might be conscious.",sub="A 2024 study of 300 US adults (Neuroscience of Consciousness). Experts’ review says no current system is.",card="STAY GROUNDED",items=["Name what it is.","Keep big decisions yours.","Keep your secrets out of the chat."],title="2 in 3 people think ChatGPT might be conscious",text="In a 2024 study of 300 US adults, about two-thirds gave ChatGPT some possibility of consciousness, and heavier users were more likely to say so. A 2023 expert review concluded no current AI systems are conscious. Here is how to stay grounded."),
+  dict(kicker="SI (AI) + FEELINGS",head="Your chatbot says “I feel”? That’s not proof.",sub="The FTC says chatbots “can effectively mimic human characteristics, emotions, and intentions” (Sept 2025).",card="DO THIS, NOT THAT",items=["Check facts with a real person.","Take a break if you prefer it to people.","Talk to someone you trust."],title="Your chatbot says I feel? That's not proof",text="The FTC says AI chatbots can effectively mimic human characteristics, emotions and intentions, and are generally designed to talk like a friend. A chatbot claiming feelings is not evidence that it has them.")]),
+]
