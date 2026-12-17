@@ -80,6 +80,12 @@ CAR={
  ("HOW","30 surviving gears. Teeth as tiny as 1.5 mm.","Source: Tony Freeth, Scientific American"),
  ("PLOT TWIST","Nothing this advanced for 1,000+ years after.","Source: Tony Freeth, Scientific American"),
  END],
+"ancient-or-ai-herculaneum":[
+ (SERIES,"AI read a scroll burned by a volcano??",None),
+ ("THE TEA","Real. Vesuvius cooked it in 79 CE.","Machine learning found ink on 3D scans. Source: Univ. of Kentucky"),
+ ("FIRST WORD","“Purple.” Found by a college student.","Luke Farritor, 2023. Source: Scientific American"),
+ ("PLOT TWIST","$700K prize. 15 columns. ~5% of ONE scroll.","Hundreds more still sealed. Sources: UKY, Scientific American"),
+ END],
 "ancient-or-ai-talos":[
  (SERIES,"A giant bronze robot guarding Greece??",None),
  ("THE TEA","Ancient myth. His name: Talos.","Built by the god Hephaestus, first mentioned ~700 B.C. Source: Stanford News"),
@@ -117,6 +123,7 @@ CAP={
 "ai-toys-for-kids":"That cute AI toy? It’s listening 🧸 U.S. PIRG tested 7 AI toys: some guardrails broke down, and one camera took photos testers didn’t expect (Trouble in Toyland 2026). Before you wrap one, ask: can you turn the chatbot off, and can you delete the recordings?",
 "what-is-an-ai-agent":"Your AI can click buttons for you now 🤖 An AI agent takes actions toward a goal using tools like a web browser (International AI Safety Report 2026). Plot twist: hidden text on a web page can steer it, and NIST says at least one attack worked on every frontier model tested in a 2026 red-teaming contest. Keep payments and passwords for your own hand.",
 "when-will-agi-arrive":"When does AI beat humans at literally everything? 👀 Nobody knows. 2,778 published AI researchers gave a 50% chance by 2047 and 10% by 2027 (Grace et al.), and that 2047 guess moved 13 years earlier in a single year. A range, not a date.",
+"ancient-or-ai-herculaneum":"AI read a scroll burned by a volcano?? 📜 Real. Vesuvius carbonized it in 79 CE, and machine learning spotted ink on 3D scans of the still-rolled scroll (University of Kentucky). First word found: “purple,” by a college student (Scientific American). Three students split $700,000 for 15 columns, about 5% of one scroll. Real, artificial or ancient? 👇",
 "ancient-or-ai-talos":"A giant bronze robot guarding Greece?? 🤖 Ancient, and a myth. Talos was a bronze giant built by the god Hephaestus to guard Crete, first mentioned around 700 B.C. by Hesiod (Stanford News). Plot twist: Medea took him down by pulling one bolt at his ankle. 2,700 years later we still ask: how do you control a powerful machine? Real, artificial or ancient? 👇",
 "ancient-or-ai-antikythera":"A 2,000-year-old computer?? 🏛️ Real. The Antikythera mechanism, found in a shipwreck off Greece in 1901, used gears to predict eclipses (Computer History Museum). Nothing this advanced shows up for at least 1,000 years after (Tony Freeth, Scientific American). Real, artificial or ancient? 👇",
 "ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
