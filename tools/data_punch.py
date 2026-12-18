@@ -110,6 +110,12 @@ CAR={
  ("PLOT TWIST","2 in 3 people think it might be.","300 US adults. Source: Neuroscience of Consciousness, 2024"),
  ("WHY","It learned to talk from us. Mirror, not mind.","Chatbots can mimic human emotions. Source: FTC, Sept 2025"),
  END],
+"ai-romance-scams":[
+ ("SI (AI) ROMANCE SCAMS","Your match video-called you. Still fake?",None),
+ ("THE TEA","Yep. Scammers face-swap live on calls.","Source: Google fraud and scams advisory, Dec 2026"),
+ ("THE DAMAGE","$929 million lost in one year.","23,159 romance complaints. Source: FBI IC3 2025 report"),
+ ("THE RULE","Never met in person? Never send money.","Source: FTC"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -129,6 +135,7 @@ CAP={
 "ai-gift-ideas":"Your AI’s gift price might be wrong 🎁 Even OpenAI says its shopping research might make mistakes about price and availability, so check the store’s own page. 49% of holiday shoppers planned to use AI this season (National Retail Federation). The move: tell it who it’s for, what they love, your budget and your deadline. And “Sponsored” in ChatGPT = an ad (OpenAI).",
 "can-ai-do-my-taxes":"Can AI do your taxes? 🧾 Great tutor, bad preparer. In NerdWallet’s March 2026 test, chatbots nearly aced textbook tax questions, then one gave a standard deduction off by nearly $3,000. The IRS says verify any numbers AI gives you (Dirty Dozen 2026). And keep your SSN and W-2 out of the chat.",
 "is-ai-conscious":"Is your chatbot alive?? 👀 Nope. A 2023 review by 19 researchers, including Yoshua Bengio, concluded no current AI systems are conscious (arXiv). Plot twist: about 2 in 3 of 300 US adults gave ChatGPT some chance of being conscious (Neuroscience of Consciousness, 2024). It learned to talk from us: a mirror, not a mind. Enjoy the chat, keep your big decisions and your secrets for real people.",
+"ai-romance-scams":"Your match video-called you. Still fake?? 💔 Yep. Google’s Dec 2026 scams advisory says romance scammers use real-time face-swapping and voice cloning on calls. FBI IC3 counted 23,159 confidence and romance complaints and about $929 million lost in 2025. The tell is the ask, not the face: money, gift cards, crypto, a screen share or an “investment”. FTC rule: never send money to a sweetheart you haven’t met in person.",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").

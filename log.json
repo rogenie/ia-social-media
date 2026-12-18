@@ -15,7 +15,8 @@
     "what-is-an-ai-agent": "2026-12-19",
     "when-will-agi-arrive": "2026-12-21",
     "can-ai-do-my-taxes": "2026-12-23 (carousel TT 471715194, FB 471715242, YT Short 471715267; pin 2026-12-22)",
-    "is-ai-conscious": "pin 2026-12-24 (473385457); carousel/short pending"
+    "is-ai-conscious": "2026-12-25",
+    "ai-romance-scams": "2026-12-18 (rendered; live Dec 25)"
   },
   "video": {
     "ai-scams-voice-clones-and-deepfakes": "2026-12-07",
@@ -28,11 +29,11 @@
     "what-alignment-means": "2026-12-14",
     "what-is-ai": "2026-12-15"
   },
-  "scheduled_through": "2026-12-24",
-  "note": "Dec 17 run: Filled Dec 24: series carousel ancient-or-ai-herculaneum (new pack; sources UKY + Scientific American) TT+FB 10 AM, YT Short 4 PM; is-ai-conscious pin 10:30. Videos paused. Next (Dec 25): carousel = article (is-ai-conscious short/), pin = series (herculaneum pin.png).",
+  "scheduled_through": "2026-12-25",
+  "note": "Dec 18 run: Filled Dec 25: is-ai-conscious carousel TT (475001855) + FB (475001891) 10 AM, YT Short 4 PM (475001910); herculaneum series pin 10:30 (475001926). New guide ai-romance-scams (live Dec 25) pack rendered, pending. Videos paused. Next (Dec 26): carousel = NEW series pack (all used), pin = ai-romance-scams pin.png (live Dec 25).",
   "pending_packs": {
     "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
-    "is-ai-conscious": "pin.png scheduled 2026-12-24; short/ + ig/ + yt-short carousel still to schedule (live Dec 23); pin2/pin3 unscheduled"
+    "ai-romance-scams": "pin/pin2/pin3 + short/ + ig/ + yt-short rendered Dec 18; guide live Dec 25; nothing scheduled yet"
   },
   "extra_pins": [
     "2026-12/what-is-ai/pin3.png",
@@ -51,7 +52,9 @@
     "2026-12/when-will-agi-arrive/pin2.png",
     "2026-12/when-will-agi-arrive/pin3.png",
     "2026-12/can-ai-do-my-taxes/pin2.png",
-    "2026-12/can-ai-do-my-taxes/pin3.png"
+    "2026-12/can-ai-do-my-taxes/pin3.png",
+    "2026-12/is-ai-conscious/pin2.png",
+    "2026-12/is-ai-conscious/pin3.png"
   ],
   "ancient": {
     "ancient-or-ai-noahs-ark": "carousel 2026-12-10, pin 2026-12-11",
@@ -60,10 +63,10 @@
     "ancient-or-ai-fake-history-videos": "carousel 2026-12-16 (site guide, live Dec 16); pin2 2026-12-17; pin 2026-12-18; pin3 2026-12-19",
     "ancient-or-ai-antikythera": "carousel 2026-12-20 (TT 466610074, FB 466609790, YT Short 466609835); pin 2026-12-21 (468295593)",
     "ancient-or-ai-talos": "carousel 2026-12-22 (TT 470026063, FB 470026092, YT Short 470026121); pin 2026-12-23 (471715301)",
-    "ancient-or-ai-herculaneum": "carousel 2026-12-24 (TT 473385364, FB 473385386, YT Short 473385417); pin.png unscheduled"
+    "ancient-or-ai-herculaneum": "carousel 2026-12-24 (TT 473385364, FB 473385386, YT Short 473385417); pin.png unscheduled; pin 2026-12-25 (475001926)"
   },
   "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
-  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516. Dec 22 talos 470026092. Dec 23 can-ai-do-my-taxes 471715242. Dec 24 herculaneum 473385386.",
-  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545. Dec 22 talos 470026121. Dec 23 can-ai-do-my-taxes 471715267. Dec 24 herculaneum 473385417.",
+  "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516. Dec 22 talos 470026092. Dec 23 can-ai-do-my-taxes 471715242. Dec 24 herculaneum 473385386. Dec 25 is-ai-conscious 475001891.",
+  "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545. Dec 22 talos 470026121. Dec 23 can-ai-do-my-taxes 471715267. Dec 24 herculaneum 473385417. Dec 25 is-ai-conscious 475001910.",
   "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4)."
 }
