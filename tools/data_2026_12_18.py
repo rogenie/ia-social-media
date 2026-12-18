@@ -1,0 +1,11 @@
+# Dec 18, 2026 run: pins for the queued guide ai-romance-scams (live Dec 25).
+# Facts from the guide's keyTakeaways + sources (Google Dec 2026 fraud and scams
+# advisory, FBI IC3 2025 Internet Crime Report, FTC "What To Know About Romance Scams").
+FSB="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_SCAM="275915983360250542"   # Super Intelligence (AI) Scam Safety
+PACKS=[
+dict(slug="ai-romance-scams",board=B_SCAM,book=FSB,bookname="Our Family Safety Book",live="2026-12-25",
+ pins=[dict(kicker="SI (AI) ROMANCE SCAMS",head="A video call no longer proves your match is real.",sub="Google (Dec 2026): romance scammers use real-time face-swapping and voice cloning on calls.",card="CHECK A NEW MATCH",items=["Reverse-search their photos.","Treat the video call as weak evidence.","Tell someone you trust before any money moves."],title="A video call no longer proves your online match is real",text="Google's December 2026 scams advisory says romance scammers use real-time face-swapping and voice cloning to appear on video calls as a stolen persona. Here is how to check a new match before any money moves."),
+  dict(kicker="SI (AI) ROMANCE SCAMS",head="$929 million lost to romance scams in one year.",sub="FBI IC3 2025 report: 23,159 confidence and romance complaints, about $929 million in reported losses.",card="THE TELL IS THE ASK",items=["Money or gift cards.","Crypto or an “investment”.","A screen share or a move to an encrypted app."],title="$929 million lost to romance scams in one year",text="The FBI's Internet Crime Complaint Center recorded 23,159 confidence and romance complaints and about $929 million in reported losses in 2025. The warning sign is the ask, not the face."),
+  dict(kicker="SI (AI) ROMANCE SCAMS",head="Never met in person? Never send money.",sub="The FTC’s rule: never send money or gifts to a sweetheart you haven’t met in person.",card="DO THIS, NOT THAT",items=["Stop chatting if they ask for money.","Call your bank right away if you paid.","Report at ReportFraud.ftc.gov."],title="Never met in person? Never send money",text="The FTC's rule is short: never send money or gifts to a sweetheart you haven't met in person. If you already paid, contact your bank or payment company right away and report it at ReportFraud.ftc.gov.")]),
+]
