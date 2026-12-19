@@ -92,6 +92,12 @@ CAR={
  ("HIS JOB","Lap Crete 3x a day. Yeet boulders at ships.","Source: Stanford News, Adrienne Mayor"),
  ("PLOT TWIST","Medea took him down by pulling ONE bolt.","Source: Argonautica, via Stanford News"),
  END],
+"ancient-or-ai-gobekli-tepe":[
+ (SERIES,"A temple older than Stonehenge by 6,000 YEARS??",None),
+ ("THE TEA","Real. Göbekli Tepe, Turkey. ~11,600 years old.","Source: National Geographic"),
+ ("PLOT TWIST","Built by hunter-gatherers. Before farming.","No metal tools either. Source: Smithsonian Magazine"),
+ ("LOST CIVILIZATION?","No receipts. No writing, metal or pottery.","Nothing like that from the era. Source: Scientific American"),
+ END],
 "ai-gift-ideas":[
  ("SI (AI) GIFTS","Your AI’s gift price might be wrong.",None),
  ("THE TEA","Half of holiday shoppers planned to use AI.","49% this season. Source: National Retail Federation, Nov 2026"),
@@ -136,6 +142,7 @@ CAP={
 "can-ai-do-my-taxes":"Can AI do your taxes? 🧾 Great tutor, bad preparer. In NerdWallet’s March 2026 test, chatbots nearly aced textbook tax questions, then one gave a standard deduction off by nearly $3,000. The IRS says verify any numbers AI gives you (Dirty Dozen 2026). And keep your SSN and W-2 out of the chat.",
 "is-ai-conscious":"Is your chatbot alive?? 👀 Nope. A 2023 review by 19 researchers, including Yoshua Bengio, concluded no current AI systems are conscious (arXiv). Plot twist: about 2 in 3 of 300 US adults gave ChatGPT some chance of being conscious (Neuroscience of Consciousness, 2024). It learned to talk from us: a mirror, not a mind. Enjoy the chat, keep your big decisions and your secrets for real people.",
 "ai-romance-scams":"Your match video-called you. Still fake?? 💔 Yep. Google’s Dec 2026 scams advisory says romance scammers use real-time face-swapping and voice cloning on calls. FBI IC3 counted 23,159 confidence and romance complaints and about $929 million lost in 2025. The tell is the ask, not the face: money, gift cards, crypto, a screen share or an “investment”. FTC rule: never send money to a sweetheart you haven’t met in person.",
+"ancient-or-ai-gobekli-tepe":"A temple older than Stonehenge by 6,000 years?? 🗿 Real. Göbekli Tepe in Turkey was built about 11,600 years ago (National Geographic) by hunter-gatherers, before farming (Smithsonian). The “lost super-civilization” theory? No receipts: no metal tools, no writing, not even pottery from that era (Scientific American). Real, artificial or ancient? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
