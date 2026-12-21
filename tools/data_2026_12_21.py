@@ -1,0 +1,11 @@
+# Dec 21, 2026 run: pins for the queued guide ai-smart-glasses-privacy (live Dec 28).
+# Facts from the guide's keyTakeaways + sources (Meta AI Glasses Voice Controls Privacy
+# Notice, Engadget Oct 2026 settings guide, CNN via KRDO Nov 12 2026).
+LOG="https://www.amazon.com/dp/B0HV2WCNW9?tag=intelligentiaantiqua82-20"
+B_BEG="275915983360250543"   # Super Intelligence (AI) for Beginners (how-to)
+PACKS=[
+dict(slug="ai-smart-glasses-privacy",board=B_BEG,book=LOG,bookname="The Large-Print Password & Account Logbook",live="2026-12-28",
+ pins=[dict(kicker="SI (AI) SMART GLASSES",head="Your AI glasses keep your voice for up to a year.",sub="Meta’s AI glasses notice: voice transcripts and recordings are stored to improve its products, and trained staff review some.",card="CHANGE THESE IN THE APP",items=["Hey Meta wake word.","Cloud media + sharing additional data.","Store visual data from AI requests."],title="Your AI smart glasses keep your voice for up to a year",text="Meta's AI glasses privacy notice says voice transcripts and recordings are stored to improve its products, for up to one year, and trained staff review some. Here are the four settings in the Meta AI app to change before you wear them out."),
+  dict(kicker="SI (AI) SMART GLASSES",head="The recording light is not consent.",sub="Experts told CNN an LED light isn’t enough to protect bystanders’ privacy.",card="GLASSES MANNERS",items=["Say out loud when you record.","Take them off where you are asked to.","Delete old recordings in the app."],title="Smart glasses: the recording light is not consent",text="Experts told CNN that an LED recording light isn't enough to protect bystanders' privacy. Three habits keep the people around you comfortable when you wear AI glasses."),
+  dict(kicker="SI (AI) SMART GLASSES",head="New AI glasses? Change 4 settings first.",sub="Engadget’s guide: four switches in the Meta AI app matter most.",card="IN THE META AI APP",items=["Hey Meta wake word.","Cloud media.","Share additional data.","Store visual data from AI."],title="New AI smart glasses? Change these 4 privacy settings first",text="Engadget's settings guide names four switches in the Meta AI app that matter most for Ray-Ban Meta glasses. Check them again after every app update.")]),
+]
