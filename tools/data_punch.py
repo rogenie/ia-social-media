@@ -122,6 +122,18 @@ CAR={
  ("THE DAMAGE","$929 million lost in one year.","23,159 romance complaints. Source: FBI IC3 2025 report"),
  ("THE RULE","Never met in person? Never send money.","Source: FTC"),
  END],
+"ancient-or-ai-pandora":[
+ (SERIES,"Ancient Greeks imagined an AI AGENT??",None),
+ ("THE TEA","Pandora: built by a god, not born.","Made by Hephaestus. Source: Stanford News"),
+ ("HER ONE JOB","Sneak in. Release the jar of miseries.","“A kind of AI agent.” Adrienne Mayor, Stanford. Source: Stanford News"),
+ ("PLOT TWIST","Myth, not machine. But the real question: built to do what?",None),
+ END],
+"ai-smart-glasses-privacy":[
+ ("SI (AI) SMART GLASSES","Your AI glasses save your voice for up to a YEAR??",None),
+ ("THE TEA","And trained staff review some of it.","Source: Meta AI glasses privacy notice, Dec 2026"),
+ ("THE FIX","4 switches: Hey Meta, cloud media, extra data, visual data.","In the Meta AI app. Source: Engadget"),
+ ("THE MANNERS","The little light isn’t consent. Say you’re recording.","Experts to CNN: an LED isn’t enough."),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -143,11 +155,13 @@ CAP={
 "is-ai-conscious":"Is your chatbot alive?? 👀 Nope. A 2023 review by 19 researchers, including Yoshua Bengio, concluded no current AI systems are conscious (arXiv). Plot twist: about 2 in 3 of 300 US adults gave ChatGPT some chance of being conscious (Neuroscience of Consciousness, 2024). It learned to talk from us: a mirror, not a mind. Enjoy the chat, keep your big decisions and your secrets for real people.",
 "ai-romance-scams":"Your match video-called you. Still fake?? 💔 Yep. Google’s Dec 2026 scams advisory says romance scammers use real-time face-swapping and voice cloning on calls. FBI IC3 counted 23,159 confidence and romance complaints and about $929 million lost in 2025. The tell is the ask, not the face: money, gift cards, crypto, a screen share or an “investment”. FTC rule: never send money to a sweetheart you haven’t met in person.",
 "ancient-or-ai-gobekli-tepe":"A temple older than Stonehenge by 6,000 years?? 🗿 Real. Göbekli Tepe in Turkey was built about 11,600 years ago (National Geographic) by hunter-gatherers, before farming (Smithsonian). The “lost super-civilization” theory? No receipts: no metal tools, no writing, not even pottery from that era (Scientific American). Real, artificial or ancient? 👇",
+"ancient-or-ai-pandora":"Ancient Greeks imagined an AI agent?? 🏺 Kinda. In the myth, Pandora was built, not born: made by Hephaestus, god of invention. Stanford historian Adrienne Mayor: “It could be argued that Pandora was a kind of AI agent. Her only mission was to infiltrate the human world and release her jar of miseries” (Stanford News). Myth, not machine, but the question is real: what is a smart thing built to do? Real, artificial or ancient? 👇",
+"ai-smart-glasses-privacy":"Your AI glasses save your voice for up to a year?? 👓 Meta’s own AI glasses privacy notice says voice transcripts and recordings are stored to improve its products, for up to one year, and trained staff review some. The fix (Engadget): in the Meta AI app, check Hey Meta, cloud media, sharing additional data and storing visual data from AI requests. And the recording light isn’t consent: experts told CNN an LED isn’t enough for bystanders. Say it out loud when you record.",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
 # Every caption ends with the book line + disclosure; pins link straight to the book.
-BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG),"what-is-an-ai-agent":("The Large-Print Password & Account Logbook",LOG)}
+BOOK={"what-not-to-tell-ai-chatbots":("The Large-Print Password & Account Logbook",LOG),"what-is-an-ai-agent":("The Large-Print Password & Account Logbook",LOG),"ai-smart-glasses-privacy":("The Large-Print Password & Account Logbook",LOG)}
 def book(slug): return BOOK.get(slug,("Our Family Safety Book",FSB))
 DISCLOSE="#ad #CommissionsEarned As an Amazon Associate I earn from qualifying purchases."
 def caption(slug,tags):
