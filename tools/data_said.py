@@ -24,7 +24,7 @@ PACKS={
  quote="“I’m extremely concerned about the labor market effects… within the next two years in the white-collar space.”",qsrc="Bill Gates to The Atlantic, August 2026. Source: Benzinga",
  verdict="TICKING",why="His window for office work closes in August 2028.",vsrc="He gave it two years.",
  vote="Is your job safe?",guide=A+"will-ai-take-my-job/",
- cap="Bill Gates gave office work two years ⏳ That puts the deadline at August 2028. We’ll be back to check. Is your job safe? 👇",
+ cap="Bill Gates says AI could shake up office jobs within two years ⏳ That window closes in August 2028. We’ll be back to check. Is your job safe? 👇",
  tags="#BillGates #AIjobs #AIpredictions #futureofwork #TheySaidIt",
  src=["https://finance.yahoo.com/technology/ai/articles/bill-gates-says-am-extremely-120057189.html"]),
 "said-musk-robotaxi":dict(who="ELON MUSK",year="2019",claim="A million robotaxis by next year.",
