@@ -4,6 +4,19 @@ Brand: Metricool blogId 8660300 (facebook page 814295485106334, pinterest, tikto
 Media: commit finished files to this repo under YYYY-MM/<slug>/ and use
 https://raw.githubusercontent.com/rogenie/ia-social-media/main/<path> as Metricool media URLs. Keep videos under ~5 MB (crf 26-28).
 
+## CONTENT MIX: "They Said It" leads (Dec 22, 2026; her words: "redo our content strategy and do cited predictions by famous people like this", then "too much reading though, make it a little succinct, take screenshot from x if you need to")
+Replaces the "50/50 Ancient or AI?" split below. Everything else (no Instagram, no approvals, video pause, affiliate lines, post times) still holds.
+- Carousel (TikTok + Facebook 10 AM, YouTube Short 4 PM) by weekday: Mon, Wed, Thu, Sat = They Said It. Tue, Fri = newest site guide. Sun = Ancient or AI? (the Sunday 5:30 PM kit promo stays).
+- Pin (10:30 AM): the day after a They Said It carousel, pin that pack's pin.png. Other days: guide or ancient pins.
+- One prediction per post, 4 slides, nothing longer: (1) who + year + the claim in 8 words or fewer, (2) their real words + source, (3) a verdict stamp + one line of proof, (4) a question to vote on.
+- Verdicts: CALLED IT, MISSED (deadline passed), DATE MOVED (they changed it), LATE, BUT RIGHT, TICKING (deadline still ahead). Judge the claim, never the person. No insults, no "liar" or "fraud", no guessing at motives.
+- Receipts: trace every quote to the interview, post, paper or book, or to a major outlet quoting it word for word. Words inside quote marks are never paraphrased; mark cuts with "…". Fan-made prediction lists on TikTok or X are leads only. If the original can't be found, skip it. If a claim is years old, check whether the person has since updated it.
+- X screenshots: only a real capture of the real post, with its link kept in `src`. Never draw or recreate a post, and no AI images of real people.
+- Money predictions (coins, stocks, prices) are out: this series is about SI (AI), not investing.
+- Files: tools/data_said.py (text, sources, guide link, caption) and tools/said.py (renders short/, ig/, pin.png). Then tools/short.py for the Short and `tools/fb.py <slug> "<caption>" <guide>` for Facebook. Pin link = Family Safety Book, board "SI (AI) Explained".
+- Rendered and waiting: see log.json `said`. When fewer than 2 are waiting, research and add 2 more. Leads not yet verified: Ray Kurzweil (human-level by 2029), Musk (work optional in 10 to 20 years; humanoid robots on sale by end of 2027), Jensen Huang (passes any human test by 2029), Marvin Minsky 1970, Dario Amodei (entry-level jobs).
+- From Dec 30, 2026 (goes live about 4:10 AM PT) link the site guide https://intelligentiaantiqua.com/articles/famous-ai-predictions/ from every They Said It post. Before that use the pack's own `guide`.
+
 ## NO INSTAGRAM (Dec 13, 2026; her words: "do not include that platform in any automation. I post there manually")
 Overrides every other section and every run prompt.
 - Never schedule, publish or draft anything to Instagram (no IG carousels, Reels, Stories, Trial Reels). No "instagram" provider in any Metricool post, including Lazy Girl and the Safety Kit promo.
@@ -81,7 +94,7 @@ Her mix: about 10% of videos are automated Safety Kit promos; the rest are her o
 - You may render a pack for a queued guide early, but only schedule posts that link to it on or after its `publishDate`. Never schedule a post for a date before the guide's `publishDate`.
 - Queue as of Dec 8: ai-toys-for-kids (Dec 9), what-is-an-ai-agent (Dec 11), when-will-agi-arrive (Dec 14). New guides keep arriving Mon/Wed/Fri; check publishDate every run.
 
-## "Ancient or AI?" 50/50 mix (added Dec 9, 2026; her words: "50% controversial with hook around is it real artificial or is it ancient?")
+## "Ancient or AI?" (now Sundays only, see CONTENT MIX at the top; was a 50/50 mix) (added Dec 9, 2026; her words: "50% controversial with hook around is it real artificial or is it ancient?")
 - Half of all image posts are the "Ancient or AI?" series (hook: "Real, artificial or ancient?"). Videos stay paused.
 - Daily split: carousels alternate days (series, article, series...), pins alternate the opposite way, so every day has one series post and one article post. If a day's slot is already filled, keep the mix over the week instead.
 - Packs live in tools/data_ancient.py; render with `python3 tools/gen_ancient.py [slug]` (7 JPEG slides + PNG pin under 2026-12/<slug>/). Log each in log.json `ancient` (slug -> date used).
