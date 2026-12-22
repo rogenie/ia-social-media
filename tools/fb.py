@@ -3,7 +3,7 @@
 # real guide URL + the tagged Amazon book link, keeping the #ad disclosure.
 # Usage: python3 tools/fb.py <slug> "<tiktok caption>" <guide_url> [YYYY-MM-DDTHH:MM:SS]
 #   prints the Metricool info JSON for a Facebook POST with the 4:5 ig/ slides.
-import json, subprocess, sys
+import glob, json, os, subprocess, sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import data_punch as p
 
@@ -22,7 +22,8 @@ def fb_caption(tt_caption, guide_url, slug):
 
 def media(slug, sha=None):
     sha = sha or subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-    return [f"{REPO}/{sha}/2026-12/{slug}/ig/slide{i}.jpg" for i in range(1, 6)]
+    n = len(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "2026-12", slug, "ig", "slide*.jpg")))  # 5, or 4 for said-*
+    return [f"{REPO}/{sha}/2026-12/{slug}/ig/slide{i}.jpg" for i in range(1, n + 1)]
 
 
 def info(slug, tt_caption, guide_url, when, sha=None):
