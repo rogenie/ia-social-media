@@ -134,6 +134,12 @@ CAR={
  ("THE FIX","4 switches: Hey Meta, cloud media, extra data, visual data.","In the Meta AI app. Source: Engadget"),
  ("THE MANNERS","The little light isn’t consent. Say you’re recording.","Experts to CNN: an LED isn’t enough."),
  END],
+"famous-ai-predictions":[
+ ("SI (AI) PREDICTIONS","7 famous AI predictions. How many flopped?",None),
+ ("THE TEA","Three straight up missed the deadline.","Musk’s robotaxis, Hinton’s radiologists, Simon’s 20 years. Sources: in the full guide"),
+ ("PLOT TWIST","One came true. 25 years late.","Alan Turing, 1950. Source: Jones & Bergen, UC San Diego, 2025"),
+ ("THE RULE","No deadline? Not a prediction. Just vibes.",None),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -157,6 +163,7 @@ CAP={
 "ancient-or-ai-gobekli-tepe":"A temple older than Stonehenge by 6,000 years?? 🗿 Real. Göbekli Tepe in Turkey was built about 11,600 years ago (National Geographic) by hunter-gatherers, before farming (Smithsonian). The “lost super-civilization” theory? No receipts: no metal tools, no writing, not even pottery from that era (Scientific American). Real, artificial or ancient? 👇",
 "ancient-or-ai-pandora":"Ancient Greeks imagined an AI agent?? 🏺 Kinda. In the myth, Pandora was built, not born: made by Hephaestus, god of invention. Stanford historian Adrienne Mayor: “It could be argued that Pandora was a kind of AI agent. Her only mission was to infiltrate the human world and release her jar of miseries” (Stanford News). Myth, not machine, but the question is real: what is a smart thing built to do? Real, artificial or ancient? 👇",
 "ai-smart-glasses-privacy":"Your AI glasses save your voice for up to a year?? 👓 Meta’s own AI glasses privacy notice says voice transcripts and recordings are stored to improve its products, for up to one year, and trained staff review some. The fix (Engadget): in the Meta AI app, check Hey Meta, cloud media, sharing additional data and storing visual data from AI requests. And the recording light isn’t consent: experts told CNN an LED isn’t enough for bystanders. Say it out loud when you record.",
+"famous-ai-predictions":"We checked 7 famous AI predictions 👀 3 missed the deadline, 1 had its date moved, 1 came true about 25 years late, 1 landed on time and 1 is still open. Next time you see one, ask: what were the exact words, what’s the deadline, and what would count as wrong? Whose prediction should we check next? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
