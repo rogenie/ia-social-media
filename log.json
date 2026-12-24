@@ -31,8 +31,8 @@
   "what-alignment-means": "2026-12-14",
   "what-is-ai": "2026-12-15"
  },
- "scheduled_through": "2026-12-30",
- "note": "Dec 23 run: filled Dec 30 (said-musk-robotaxi carousel TT+FB 10 AM, YT Short 4 PM; famous-ai-predictions launch pin 10:30). Next (Dec 31, Thu): carousel said-altman-insights, pin said-musk-robotaxi. Fri Jan 1: carousel famous-ai-predictions, pin said-altman-insights. Sunday Jan 3: ancient-or-ai-herculaneum. Waiting They Said It packs already link the famous-ai-predictions guide. Videos still paused (no ElevenLabs).",
+ "scheduled_through": "2026-12-31",
+ "note": "Dec 24 run: filled Dec 31 (said-altman-insights carousel TT+FB 10 AM, YT Short 4 PM; said-musk-robotaxi pin 10:30). No new guides. Next (Fri Jan 1): carousel famous-ai-predictions, pin said-altman-insights. Sat Jan 2: carousel said-simon-any-job. Sunday Jan 3: ancient-or-ai-herculaneum. After Jan 2 only said-turing-chat is waiting, so research 2 more They Said It packs. Videos still paused (no ElevenLabs).",
  "pending_packs": {
   "will-ai-take-my-job": "pin.png scheduled 2026-12-16; short/ carousel (TT+IG) still to schedule",
   "ai-romance-scams": "pin.png 2026-12-26 (476229671); carousel TT 477395746 + FB 477395765 + YT Short 477395785 on 2026-12-27; pin2/pin3 still to schedule (pin2 bumped from Dec 28 by the smart-glasses launch pin)",
@@ -78,15 +78,15 @@
   "ancient-or-ai-pandora": "WAITING for a Sunday (bumped by They Said It Dec 22): carousel and pin both unposted"
  },
  "instagram": "RETIRED Dec 13 (her: no Instagram in any automation, she posts there manually). All scheduled IG posts Dec 13-19 set to Metricool drafts; IG removed from Lazy Girl Day 5 post. Never schedule IG.",
- "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516. Dec 22 talos 470026092. Dec 23 can-ai-do-my-taxes 471715242. Dec 24 herculaneum 473385386. Dec 25 is-ai-conscious 475001891. Dec 26 gobekli-tepe 476229639. Dec 27 ai-romance-scams 477395765. Dec 28 pandora 479167562. Dec 29 ai-smart-glasses-privacy 481103097. Dec 30 said-musk-robotaxi 483014153.",
- "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545. Dec 22 talos 470026121. Dec 23 can-ai-do-my-taxes 471715267. Dec 24 herculaneum 473385417. Dec 25 is-ai-conscious 475001910. Dec 26 gobekli-tepe 476229653. Dec 27 ai-romance-scams 477395785. Dec 28 pandora 479167594. Dec 29 ai-smart-glasses-privacy 481103184. Dec 30 said-musk-robotaxi 483014180.",
+ "facebook": "FB carousel POSTs (ig/ 4:5 slides, tools/fb.py captions with clickable links): Dec 13-19 10 AM PT mirror TT/IG (Metricool 466282591, 466282915, 466283264, 466283301, 466283606, 466283626, 466283643); catch-ups 12 PM: what-not-to-tell Dec 13 (466282905), noahs-ark Dec 14 (466282928), pyramid-city Dec 15 (466283281). From Dec 20 each run adds the FB post with the carousel. Dec 20 antikythera 466609790. Dec 21 when-will-agi-arrive 468295516. Dec 22 talos 470026092. Dec 23 can-ai-do-my-taxes 471715242. Dec 24 herculaneum 473385386. Dec 25 is-ai-conscious 475001891. Dec 26 gobekli-tepe 476229639. Dec 27 ai-romance-scams 477395765. Dec 28 pandora 479167562. Dec 29 ai-smart-glasses-privacy 481103097. Dec 30 said-musk-robotaxi 483014153. Dec 31 said-altman-insights 484692382.",
+ "youtube": "Silent carousel Shorts (tools/short.py, 4 PM PT, RUNBOOK 'YouTube'): Dec 15 what-is-ai 466313628, Dec 16 fake-history 466313648, Dec 17 ai-toys 466313666, Dec 18 ai-gift-ideas 466313686, Dec 19 what-is-an-ai-agent 466313707. Dec 14 vending-machine yt-short.mp4 rendered but NOT scheduled yet. From Dec 20 each run adds the YouTube Short with the carousel. Dec 20 antikythera 466609835. Dec 21 when-will-agi-arrive 468295545. Dec 22 talos 470026121. Dec 23 can-ai-do-my-taxes 471715267. Dec 24 herculaneum 473385417. Dec 25 is-ai-conscious 475001910. Dec 26 gobekli-tepe 476229653. Dec 27 ai-romance-scams 477395785. Dec 28 pandora 479167594. Dec 29 ai-smart-glasses-privacy 481103184. Dec 30 said-musk-robotaxi 483014180. Dec 31 said-altman-insights 484692404.",
  "kit_promo": "Weekly Sun 5:30 PM PT TikTok, autoPublish: Dec 13 (-6253461104986534293), Dec 20 466610291 (kit-promo-1.mp4), Dec 27 477395815 (kit-promo-1.mp4).",
  "said": {
   "said-musk-smarter": "carousel 2026-12-24, pin 2026-12-25",
   "said-hinton-radiologists": "carousel 2026-12-26, pin 2026-12-27",
   "said-gates-jobs": "carousel 2026-12-28, pin 2026-12-29",
-  "said-musk-robotaxi": "carousel 2026-12-30 (TT 483014120, FB 483014153, YT Short 483014180), pin 2026-12-31 still to schedule",
-  "said-altman-insights": "waiting: carousel 2026-12-31 (his deadline day), pin 2027-01-01",
+  "said-musk-robotaxi": "carousel 2026-12-30 (TT 483014120, FB 483014153, YT Short 483014180), pin 2026-12-31 (484692428)",
+  "said-altman-insights": "carousel 2026-12-31 (TT 484692362, FB 484692382, YT Short 484692404), pin 2027-01-01 still to schedule",
   "said-simon-any-job": "waiting: carousel 2027-01-02, pin 2027-01-03",
   "said-turing-chat": "waiting: carousel 2027-01-04, pin 2027-01-05"
  }
