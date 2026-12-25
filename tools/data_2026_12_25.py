@@ -1,0 +1,10 @@
+# Dec 25, 2026 run: pins for the queued guide how-much-water-does-ai-use (live Jan 1, 2027).
+# Facts from the guide's keyTakeaways + sources (OpenAI, arXiv 2304.03271, Berkeley Lab).
+FAM="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_EXP="275915983360250546"   # SI (AI) Explained
+PACKS=[
+dict(slug="how-much-water-does-ai-use",board=B_EXP,book=FAM,bookname="Our Family Safety Book",live="2027-01-01",
+ pins=[dict(kicker="SI (AI), BY THE NUMBERS",head="Does one AI chat use a bottle of water?",sub="Not according to the study behind the claim.",card="WHAT IT REALLY SAID",items=["One bottle covered about 10 to 50 replies.","It studied GPT-3, an older model.","Source: arXiv 2304.03271"],title="Does one AI chat use a bottle of water?",text="The bottle-of-water claim comes from a university study of GPT-3, an older Super Intelligence (AI) model. It said one bottle covered roughly 10 to 50 responses, not one."),
+  dict(kicker="SI (AI), BY THE NUMBERS",head="One question is small. The total is not.",sub="Two true numbers that get mixed up.",card="KEEP THEM APART",items=["Typical ChatGPT or Codex query: 0.33 watt-hours (OpenAI, July 2026).","U.S. data centers: about 4.7% of U.S. electricity in 2024 (Berkeley Lab)."],title="How much power does AI use? Two numbers to know",text="OpenAI says its median query in July 2026 used 0.33 watt-hours. U.S. data centers used about 4.7% of the country’s electricity in 2024, and that covers far more than Super Intelligence (AI) chatbots."),
+  dict(kicker="SI (AI), BY THE NUMBERS",head="Scary AI water stat? Ask 4 questions.",sub="Check the number before you share it.",card="THE 4-QUESTION CHECK",items=["One question, or a whole industry?","Typical, or average?","Is the power plant counted?","Which model, and what year?"],title="How to check any AI water or energy claim",text="Before you share a Super Intelligence (AI) water or energy number, ask: is it per question or for an industry, typical or average, does it count the power plant, and which model and year?")]),
+]

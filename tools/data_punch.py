@@ -140,6 +140,12 @@ CAR={
  ("PLOT TWIST","One came true. 25 years late.","Alan Turing, 1950. Source: Jones & Bergen, UC San Diego, 2025"),
  ("THE RULE","No deadline? Not a prediction. Just vibes.",None),
  END],
+"how-much-water-does-ai-use":[
+ ("SI (AI) MYTHS","One chatbot message = one bottle of water??",None),
+ ("THE TEA","Nope. The study said 10 to 50 replies.","Per 500 mL bottle, for GPT-3, an older model. Source: arXiv 2304.03271"),
+ ("A TYPICAL QUESTION","About 15 seconds of TV.","Median ChatGPT or Codex query, July 2026. Company’s own numbers. Source: OpenAI"),
+ ("PLOT TWIST","The total? Still huge.","U.S. data centers: about 4.7% of U.S. electricity in 2024, not just AI. Source: Berkeley Lab"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -164,6 +170,7 @@ CAP={
 "ancient-or-ai-pandora":"Ancient Greeks imagined an AI agent?? 🏺 Kinda. In the myth, Pandora was built, not born: made by Hephaestus, god of invention. Stanford historian Adrienne Mayor: “It could be argued that Pandora was a kind of AI agent. Her only mission was to infiltrate the human world and release her jar of miseries” (Stanford News). Myth, not machine, but the question is real: what is a smart thing built to do? Real, artificial or ancient? 👇",
 "ai-smart-glasses-privacy":"Your AI glasses save your voice for up to a year?? 👓 Meta’s own AI glasses privacy notice says voice transcripts and recordings are stored to improve its products, for up to one year, and trained staff review some. The fix (Engadget): in the Meta AI app, check Hey Meta, cloud media, sharing additional data and storing visual data from AI requests. And the recording light isn’t consent: experts told CNN an LED isn’t enough for bystanders. Say it out loud when you record.",
 "famous-ai-predictions":"We checked 7 famous AI predictions 👀 3 missed the deadline, 1 had its date moved, 1 came true about 25 years late, 1 landed on time and 1 is still open. Next time you see one, ask: what were the exact words, what’s the deadline, and what would count as wrong? Whose prediction should we check next? 👇",
+"how-much-water-does-ai-use":"Does one chatbot message drink a whole bottle of water?? 💧 Nope. The study behind that claim looked at GPT-3, an older model, and said one bottle covered roughly 10 to 50 replies. OpenAI says its typical query in July 2026 used 0.33 watt-hours, about 15 seconds of TV. Plot twist: the total is still huge. U.S. data centers used about 4.7% of the country’s electricity in 2024, and that covers far more than chatbots. Did you believe the bottle thing? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
