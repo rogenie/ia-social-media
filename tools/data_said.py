@@ -55,6 +55,20 @@ PACKS={
  cap="He called it 75 years early 🤯 Alan Turing said computers would pass for human in a 5-minute chat by about 2000. It took until 2025. Could you spot the bot? 👇",
  tags="#AlanTuring #TuringTest #AIpredictions #AIhistory #TheySaidIt",
  src=["https://courses.csail.mit.edu/6.803/pdf/turing.pdf","https://arxiv.org/html/2503.23674v1"]),
+"said-kurzweil-2029":dict(who="RAY KURZWEIL",year="2024",claim="AI matches humans by 2029.",
+ quote="“Human-level intelligence… by 2029 that will be achieved in most respects.”",qsrc="Ray Kurzweil to The Observer, June 2024. Source: Yahoo Finance UK",
+ verdict="TICKING",why="He first said 2029 back in 1999. He still hasn’t moved it.",vsrc="Sources: TIME; Peter Diamandis, June 2026",
+ vote="2029: too soon or too late?",guide=A+"famous-ai-predictions/",
+ cap="Same date since 1999 ⏳ Ray Kurzweil said computers would match human intelligence by 2029, and he repeated it in 2026. Too soon, too late, or spot on? 👇",
+ tags="#RayKurzweil #AIpredictions #AGI #futuretech #TheySaidIt",
+ src=["https://uk.finance.yahoo.com/news/ai-scientist-ray-kurzweil-going-150002858.html","https://time.com/7012871/ray-kurzweil/","https://metatrends.substack.com/p/this-week-on-moonshots-ray-kurzweil"]),
+"said-simon-chess":dict(who="SIMON & NEWELL",year="1957",claim="A computer is chess champion in 10 years.",
+ quote="“…within ten years a digital computer will be the world’s chess champion…”",qsrc="Herbert Simon and Allen Newell, 1957 speech, printed 1958. Source: Quote Investigator",
+ verdict="LATE, BUT RIGHT",why="It took 40. In May 1997, Deep Blue beat champion Garry Kasparov.",vsrc="First computer to do it. Source: IBM",
+ vote="Could you beat a chess bot?",guide=A+"famous-ai-predictions/",
+ cap="Right idea, wrong decade ♟️ Two AI pioneers gave computers 10 years to become chess champion. It took 40. Could you beat a chess bot? 👇",
+ tags="#chess #DeepBlue #AIhistory #AIpredictions #TheySaidIt",
+ src=["https://quoteinvestigator.com/2024/04/18/ai-prediction/","https://ibm.com/history/deep-blue"]),
 }
 def caption(slug):
     p=PACKS[slug]
