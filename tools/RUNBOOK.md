@@ -14,7 +14,7 @@ Replaces the "50/50 Ancient or AI?" split below. Everything else (no Instagram, 
 - X screenshots: only a real capture of the real post, with its link kept in `src`. Never draw or recreate a post, and no AI images of real people.
 - Money predictions (coins, stocks, prices) are out: this series is about SI (AI), not investing.
 - Files: tools/data_said.py (text, sources, guide link, caption) and tools/said.py (renders short/, ig/, pin.png). Then tools/short.py for the Short and `tools/fb.py <slug> "<caption>" <guide>` for Facebook. Pin link = Family Safety Book, board "SI (AI) Explained".
-- Rendered and waiting: see log.json `said`. When fewer than 2 are waiting, research and add 2 more. Leads not yet verified: Ray Kurzweil (human-level by 2029), Musk (work optional in 10 to 20 years; humanoid robots on sale by end of 2027), Jensen Huang (passes any human test by 2029), Marvin Minsky 1970, Dario Amodei (entry-level jobs).
+- Rendered and waiting: see log.json `said`. When fewer than 2 are waiting, research and add 2 more. Leads not yet verified: Musk (work optional in 10 to 20 years; humanoid robots on sale by end of 2027), Jensen Huang (passes any human test by 2029; Dec 26: only paraphrases found, plus his March 2026 “I think we’ve achieved AGI”, so find his exact words first), Marvin Minsky 1970, Dario Amodei (entry-level jobs).
 - From Dec 30, 2026 (goes live about 4:10 AM PT) link the site guide https://intelligentiaantiqua.com/articles/famous-ai-predictions/ from every They Said It post. Before that use the pack's own `guide`.
 
 ## NO INSTAGRAM (Dec 13, 2026; her words: "do not include that platform in any automation. I post there manually")
