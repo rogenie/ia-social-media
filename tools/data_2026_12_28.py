@@ -1,0 +1,10 @@
+# Dec 28, 2026 run: pins for the queued guide will-work-be-optional (live Jan 4, 2027).
+# Facts from the guide's keyTakeaways + sources (Fox Business, Fortune, NBER, BLS).
+FAM="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_EXP="275915983360250546"   # SI (AI) Explained
+PACKS=[
+dict(slug="will-work-be-optional",board=B_EXP,book=FAM,bookname="Our Family Safety Book",live="2027-01-04",
+ pins=[dict(kicker="THEY SAID IT",head="Will work be optional? Elon says yes.",sub="The clock is still running. Keep your alarm on.",card="WHAT WE CAN CHECK",items=["His window: “maybe it’s 10, 20 years” (Nov 2025).","That lands around 2035 to 2045.","Source: Fox Business"],title="Will work be optional? Elon Musk’s prediction, checked",text="In November 2025 Elon Musk predicted work will be optional, “maybe it’s 10, 20 years or something like that.” Nobody knows yet. Here are his exact words, the deadline and what the evidence on Super Intelligence (AI) and work shows so far."),
+  dict(kicker="THEY SAID IT, 1930",head="We were promised a 15-hour week.",sub="A famous economist gave it about a century.",card="THE SCORE SO FAR",items=["1930: John Maynard Keynes predicts a fifteen-hour week.","November 2026: the U.S. private-sector average is 34.4 hours.","Sources: NBER, BLS"],title="The 15-hour workweek we were promised in 1930",text="In 1930 John Maynard Keynes predicted a fifteen-hour week within a century. The average U.S. private-sector workweek was 34.4 hours in November 2026. What that says about today’s Super Intelligence (AI) promises."),
+  dict(kicker="SI (AI) + MONEY",head="Do people quit when they get free money?",sub="Mostly no, in one large U.S. study.",card="WHAT HAPPENED",items=["$1,000 a month for three years.","People worked about 1 to 2 hours less a week.","Source: NBER, Vivalt and colleagues"],title="Do people stop working when they get free money?",text="In a study of people given $1,000 a month for three years, participants worked about one to two hours less per week. Most of the working week stayed. What it means for Super Intelligence (AI) and universal income promises.")]),
+]

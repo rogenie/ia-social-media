@@ -69,6 +69,20 @@ PACKS={
  cap="Right idea, wrong decade ♟️ Two AI pioneers gave computers 10 years to become chess champion. It took 40. Could you beat a chess bot? 👇",
  tags="#chess #DeepBlue #AIhistory #AIpredictions #TheySaidIt",
  src=["https://quoteinvestigator.com/2024/04/18/ai-prediction/","https://ibm.com/history/deep-blue"]),
+"said-huang-tests":dict(who="JENSEN HUANG",year="2024",claim="AI aces every human test by 2029.",
+ quote="“I’m guessing in five years time, we’ll do well on every single one.”",qsrc="Jensen Huang at Stanford, March 2024, on every test you can imagine. Source: Fox Business",
+ verdict="TICKING",why="Deadline: March 2029. In 2026 he already said “I think we’ve achieved AGI.”",vsrc="By a looser test: AI starting a $1 billion business. Source: Fortune",
+ vote="Which test would AI flunk?",guide=A+"famous-ai-predictions/",
+ cap="Nvidia’s boss gave AI five years to do well on every test 📝 That was March 2024, so the clock runs to 2029. In March 2026 he said “I think we’ve achieved AGI,” but he was answering a different question: could AI start a business worth $1 billion? Which test would AI flunk? 👇",
+ tags="#JensenHuang #Nvidia #AIpredictions #AGI #TheySaidIt",
+ src=["https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-says-ai-could-pass-most-human-tests-5-years","https://fortune.com/2026/03/30/agi-definition-jensen-huang-lex-fridman-deepmind-turing-text-cognitive-taxonomy/"]),
+"said-minsky-generation":dict(who="MARVIN MINSKY",year="1967",claim="AI is basically solved in one generation.",
+ quote="“Within a generation… the problems of creating ‘artificial intelligence’ will be substantially solved.”",qsrc="Marvin Minsky, AI pioneer, in his 1967 book. Source: Quote Investigator",
+ verdict="MISSED",why="By 1982 he called it “one of the hardest” problems “science has ever undertaken.”",vsrc="Source: Quote Investigator",
+ vote="Is AI “solved” today?",guide=A+"famous-ai-predictions/",
+ cap="Even the pioneers got the date wrong 🧠 In 1967 Marvin Minsky gave AI one generation. In 1982 he said “the AI problem is one of the hardest science has ever undertaken.” Is it solved today? 👇",
+ tags="#MarvinMinsky #AIhistory #AIpredictions #SuperIntelligence #TheySaidIt",
+ src=["https://quoteinvestigator.com/2021/03/04/ai-solved/"]),
 }
 def caption(slug):
     p=PACKS[slug]
