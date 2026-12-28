@@ -146,6 +146,12 @@ CAR={
  ("A TYPICAL QUESTION","About 15 seconds of TV.","Median ChatGPT or Codex query, July 2026. Company’s own numbers. Source: OpenAI"),
  ("PLOT TWIST","The total? Still huge.","U.S. data centers: about 4.7% of U.S. electricity in 2024, not just AI. Source: Berkeley Lab"),
  END],
+"will-work-be-optional":[
+ ("SI (AI) + YOUR JOB","Elon says work will be optional??",None),
+ ("THE DEADLINE","“Maybe it’s 10, 20 years.”","Elon Musk, Nov 19, 2025. Still ticking. Source: Fox Business"),
+ ("DÉJÀ VU","In 1930 we were promised a 15-hour week.","Economist John Maynard Keynes. Source: NBER"),
+ ("REALITY CHECK","We’re at 34.4 hours.","Average U.S. private-sector workweek, Nov 2026. Source: BLS"),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -171,6 +177,7 @@ CAP={
 "ai-smart-glasses-privacy":"Your AI glasses save your voice for up to a year?? 👓 Meta’s own AI glasses privacy notice says voice transcripts and recordings are stored to improve its products, for up to one year, and trained staff review some. The fix (Engadget): in the Meta AI app, check Hey Meta, cloud media, sharing additional data and storing visual data from AI requests. And the recording light isn’t consent: experts told CNN an LED isn’t enough for bystanders. Say it out loud when you record.",
 "famous-ai-predictions":"We checked 7 famous AI predictions 👀 3 missed the deadline, 1 had its date moved, 1 came true about 25 years late, 1 landed on time and 1 is still open. Next time you see one, ask: what were the exact words, what’s the deadline, and what would count as wrong? Whose prediction should we check next? 👇",
 "how-much-water-does-ai-use":"Does one chatbot message drink a whole bottle of water?? 💧 Nope. The study behind that claim looked at GPT-3, an older model, and said one bottle covered roughly 10 to 50 replies. OpenAI says its typical query in July 2026 used 0.33 watt-hours, about 15 seconds of TV. Plot twist: the total is still huge. U.S. data centers used about 4.7% of the country’s electricity in 2024, and that covers far more than chatbots. Did you believe the bottle thing? 👇",
+"will-work-be-optional":"Elon Musk says work will be optional?? ⏰ His window: “maybe it’s 10, 20 years or something like that” (Nov 2025). Nobody knows yet, so keep your alarm on. In 1930 economist John Maynard Keynes predicted a 15-hour week within a century. In November 2026 the U.S. average was 34.4 hours (BLS). If work were optional, what would you do all day? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
