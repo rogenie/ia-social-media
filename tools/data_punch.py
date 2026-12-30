@@ -152,6 +152,12 @@ CAR={
  ("DÉJÀ VU","In 1930 we were promised a 15-hour week.","Economist John Maynard Keynes. Source: NBER"),
  ("REALITY CHECK","We’re at 34.4 hours.","Average U.S. private-sector workweek, Nov 2026. Source: BLS"),
  END],
+"ai-health-questions":[
+ ("SI (AI) + YOUR BODY","Is ChatGPT your doctor now??",None),
+ ("THE TEA","Chatbot alone: 94.9% right.","Naming the condition in made-up cases. Source: Nature Medicine, 2026"),
+ ("PLOT TWIST","People using it: under 34.5%.","No better than usual methods at home. 2024 models. Source: Nature Medicine, 2026"),
+ ("DO THIS","Emergency? Skip the chat. Call 911.","Not urgent? Use it to prep questions, then ask a real clinician."),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -178,6 +184,7 @@ CAP={
 "famous-ai-predictions":"We checked 7 famous AI predictions 👀 3 missed the deadline, 1 had its date moved, 1 came true about 25 years late, 1 landed on time and 1 is still open. Next time you see one, ask: what were the exact words, what’s the deadline, and what would count as wrong? Whose prediction should we check next? 👇",
 "how-much-water-does-ai-use":"Does one chatbot message drink a whole bottle of water?? 💧 Nope. The study behind that claim looked at GPT-3, an older model, and said one bottle covered roughly 10 to 50 replies. OpenAI says its typical query in July 2026 used 0.33 watt-hours, about 15 seconds of TV. Plot twist: the total is still huge. U.S. data centers used about 4.7% of the country’s electricity in 2024, and that covers far more than chatbots. Did you believe the bottle thing? 👇",
 "will-work-be-optional":"Elon Musk says work will be optional?? ⏰ His window: “maybe it’s 10, 20 years or something like that” (Nov 2025). Nobody knows yet, so keep your alarm on. In 1930 economist John Maynard Keynes predicted a 15-hour week within a century. In November 2026 the U.S. average was 34.4 hours (BLS). If work were optional, what would you do all day? 👇",
+"ai-health-questions":"Is ChatGPT your doctor now?? 🩺 Nope. In an Oxford-led study of 1,298 UK adults, chatbots alone named the condition in 94.9% of made-up cases. People using those same chatbots? Fewer than 34.5%, no better than their usual methods at home (Nature Medicine, 2026; it tested 2024 models). Use it to understand the words and prep questions. Leave out your name and birth date, and let a clinician make the call. Possible emergency? Skip the chat and call 911 or your local emergency number. Ever asked a chatbot about a symptom? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").
