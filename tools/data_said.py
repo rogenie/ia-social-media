@@ -83,6 +83,20 @@ PACKS={
  cap="Even the pioneers got the date wrong 🧠 In 1967 Marvin Minsky gave AI one generation. In 1982 he said “the AI problem is one of the hardest science has ever undertaken.” Is it solved today? 👇",
  tags="#MarvinMinsky #AIhistory #AIpredictions #SuperIntelligence #TheySaidIt",
  src=["https://quoteinvestigator.com/2021/03/04/ai-solved/"]),
+"said-musk-robots":dict(who="ELON MUSK",year="2026",claim="Humanoid robots on sale by end of 2027.",
+ quote="“By the end of next year, I think we’ll be selling humanoid robots to the public.”",qsrc="Elon Musk at Davos, January 2026. Source: Fox Business",
+ verdict="TICKING",why="Clock runs out Dec 31, 2027. His October 2026 update: other companies first, late 2027.",vsrc="Tesla’s Optimus robot. Source: Cult of Mac, via Yahoo Tech",
+ vote="Would you let one in your house?",guide=A+"famous-ai-predictions/",
+ cap="A robot roommate by the end of 2027?? 🤖 That’s the plan Elon Musk gave at Davos in January 2026, once Tesla is confident in “very high reliability, very high safety.” By October 2026 the plan was other companies first, likely toward the end of 2027. No price, and no date for the rest of us. We’ll be back to check. Would you let one in your house? 👇",
+ tags="#ElonMusk #Optimus #robots #AIpredictions #TheySaidIt",
+ src=["https://www.foxbusiness.com/economy/elon-musk-says-tesla-likely-sell-humanoid-robots-end-next-year","https://tech.yahoo.com/general/articles/tesla-starts-optimus-production-elon-215423739.html","https://www.nacionale.com/en/articles/can-you-buy-tesla-optimus-gen-3-robot-video-soccer-price-release-date"]),
+"said-amodei-code":dict(who="DARIO AMODEI",year="2025",claim="AI writes 90% of code in 6 months.",
+ quote="“I think we’ll be there in three to six months—where AI is writing 90 percent of the code.”",qsrc="Dario Amodei, Anthropic CEO, March 2025. Source: Council on Foreign Relations",
+ verdict="MISSED",why="Late 2025: developers said AI wrote about 22% of their code.",vsrc="Survey across 500+ organizations. Source: DX",
+ vote="Would you trust an app AI wrote?",guide=A+"famous-ai-predictions/",
+ cap="Six months came and went 💻 In March 2025 Anthropic’s CEO said AI would write 90% of code in three to six months. In late 2025, developers surveyed by DX put it at about 22%. Plot twist: by spring 2026 that survey’s early number was about 52%. Would you trust an app AI wrote? 👇",
+ tags="#DarioAmodei #coding #AIpredictions #AIjobs #TheySaidIt",
+ src=["https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic","https://newsletter.getdx.com/p/ai-generated-merged-code-holds-steady","https://newsletter.getdx.com/p/ai-authored-code-has-nearly-doubled"]),
 }
 def caption(slug):
     p=PACKS[slug]

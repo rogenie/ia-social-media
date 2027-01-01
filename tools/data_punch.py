@@ -158,6 +158,12 @@ CAR={
  ("PLOT TWIST","People using it: under 34.5%.","No better than usual methods at home. 2024 models. Source: Nature Medicine, 2026"),
  ("DO THIS","Emergency? Skip the chat. Call 911.","Not urgent? Use it to prep questions, then ask a real clinician."),
  END],
+"ai-fake-customer-service-numbers":[
+ ("SI (AI) + YOUR PHONE","Did AI just give you a scammer’s number??",None),
+ ("THE TEA","Scammers plant fake helplines where AI reads.","Hijacked city and school pages, hidden PDFs, forums. Source: Google, Dec 2026"),
+ ("RECEIPTS","AI called a fake airline number “official.”","Perplexity, asked about Emirates. Source: Aurascape, Dec 2025"),
+ ("DO THIS","Use the number on your card, bill or app.","Never straight from the SI (AI) answer."),
+ END],
 }
 CAP={
 "ancient-or-ai-noahs-ark":"They found Noah’s Ark?? 👀 Nope, AI made it. Fact-checkers rated it false (What the Fact, Oct 13, 2026). No museum + no dig team + too perfect = fake. Real, artificial or ancient? 👇",
@@ -185,6 +191,7 @@ CAP={
 "how-much-water-does-ai-use":"Does one chatbot message drink a whole bottle of water?? 💧 Nope. The study behind that claim looked at GPT-3, an older model, and said one bottle covered roughly 10 to 50 replies. OpenAI says its typical query in July 2026 used 0.33 watt-hours, about 15 seconds of TV. Plot twist: the total is still huge. U.S. data centers used about 4.7% of the country’s electricity in 2024, and that covers far more than chatbots. Did you believe the bottle thing? 👇",
 "will-work-be-optional":"Elon Musk says work will be optional?? ⏰ His window: “maybe it’s 10, 20 years or something like that” (Nov 2025). Nobody knows yet, so keep your alarm on. In 1930 economist John Maynard Keynes predicted a 15-hour week within a century. In November 2026 the U.S. average was 34.4 hours (BLS). If work were optional, what would you do all day? 👇",
 "ai-health-questions":"Is ChatGPT your doctor now?? 🩺 Nope. In an Oxford-led study of 1,298 UK adults, chatbots alone named the condition in 94.9% of made-up cases. People using those same chatbots? Fewer than 34.5%, no better than their usual methods at home (Nature Medicine, 2026; it tested 2024 models). Use it to understand the words and prep questions. Leave out your name and birth date, and let a clinician make the call. Possible emergency? Skip the chat and call 911 or your local emergency number. Ever asked a chatbot about a symptom? 👇",
+"ai-fake-customer-service-numbers":"Did AI just give you a scammer’s number?? ☎️ It happens. Researchers at Aurascape reported in December 2025 that Perplexity and Google’s AI Overview each presented fake airline numbers as real ones. Google’s December 2026 advisory says scammers plant fake helplines on hijacked city and school pages, hidden PDFs and forums. Get the number from the company’s own site, its app, the back of your card or your bill. “Support” wants gift cards, a wire transfer, remote access, your password or a verification code? Hang up. Ever been handed a fake number? 👇",
 }
 
 # Affiliate rule (her words Dec 9, 2026: "Make sure every post have affiliate link/s").

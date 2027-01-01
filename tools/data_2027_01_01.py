@@ -1,0 +1,10 @@
+# Jan 1, 2027 run: pins for the queued guide ai-fake-customer-service-numbers (live Jan 8, 2027).
+# Facts from the guide's keyTakeaways + sources (Google advisory Dec 2026, Aurascape, FTC).
+FAM="https://www.amazon.com/dp/B0HV39LHVL?tag=intelligentiaantiqua82-20"
+B_SCAM="275915983360250542"   # Super Intelligence (AI) Scam Safety
+PACKS=[
+dict(slug="ai-fake-customer-service-numbers",board=B_SCAM,book=FAM,bookname="Our Family Safety Book",live="2027-01-08",
+ pins=[dict(kicker="BEFORE YOU CALL",head="That AI “support number” might be a scammer.",sub="SI (AI) can repeat fake numbers planted online.",card="GET THE NUMBER HERE",items=["The company’s own app or website.","The back of your card.","Your bill."],title="Is that AI customer service number real? Check first",text="A Super Intelligence (AI) answer can repeat a phone number a scammer planted online. Do not call it straight from the answer. Get the number from the company’s own website, its app, the back of your card, or your bill."),
+  dict(kicker="HOW THE TRICK WORKS",head="Scammers plant numbers where AI reads.",sub="Google’s December 2026 advisory names these spots.",card="WHERE THEY HIDE",items=["Hijacked city and school web pages.","Hidden PDFs.","Public forums."],title="How fake support numbers get into AI answers",text="Google’s December 2026 fraud advisory says scammers plant fake helplines on hijacked city and school web pages, in hidden PDFs, and on public forums. Search tools read those pages, so a Super Intelligence (AI) answer can repeat the number."),
+  dict(kicker="SAVE THIS ONE",head="“Support” asked for a gift card? Hang up.",sub="Then find the real number and start again.",card="HANG UP IF THEY WANT",items=["Gift cards or a wire transfer.","Remote access to your device.","Your password or a verification code."],title="Fake customer service: when to hang up",text="Hang up if “support” wants gift cards, a wire transfer, remote access to your device, your password, or a verification code. Then get the company’s number from its own site, app, card, or bill.")]),
+]
